@@ -19247,3 +19247,17 @@ fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome
 2026-12-04T15:55:57Z,bovada,34514817,2026-12-04T15:00:00Z,ROG Journey / Counter-Strike 2 / Esports,Envy,sAw,map2,spread,2.5,sAw,away,-110,1.9091,0
 2026-12-04T15:55:57Z,kambi_paf,1030099889,2026-12-04T18:00:00Z,Svenska Elitserien,Coinstep United,SökerOrg,series,moneyline,,Coinstep United,Coinstep United,,2.95,0
 2026-12-04T15:55:57Z,kambi_paf,1030099889,2026-12-04T18:00:00Z,Svenska Elitserien,Coinstep United,SökerOrg,series,moneyline,,SökerOrg,SökerOrg,,1.38,0
+2026-12-04T22:58:32Z,kambi_paf,1030101419,2026-12-05T06:00:00Z,PGL Major,Nemiga Gaming,Legacy,series,moneyline,,Nemiga Gaming,Nemiga Gaming,,1.57,0
+2026-12-04T22:58:32Z,kambi_paf,1030101419,2026-12-05T06:00:00Z,PGL Major,Nemiga Gaming,Legacy,series,moneyline,,Legacy,Legacy,,2.3,0
+2026-12-04T22:58:32Z,kambi_paf,1030101401,2026-12-05T06:00:00Z,PGL Major,Ninjas in Pyjamas,Team Vitality,series,moneyline,,Ninjas in Pyjamas,Ninjas in Pyjamas,,4.3,0
+2026-12-04T22:58:32Z,kambi_paf,1030101401,2026-12-05T06:00:00Z,PGL Major,Ninjas in Pyjamas,Team Vitality,series,moneyline,,Team Vitality,Team Vitality,,1.19,0
+2026-12-04T22:58:32Z,kambi_paf,1030101412,2026-12-05T08:30:00Z,PGL Major,Natus Vincere,BetBoom,series,moneyline,,Natus Vincere,Natus Vincere,,1.48,0
+2026-12-04T22:58:32Z,kambi_paf,1030101412,2026-12-05T08:30:00Z,PGL Major,Natus Vincere,BetBoom,series,moneyline,,BetBoom,BetBoom,,2.55,0
+2026-12-04T22:58:32Z,kambi_paf,1030101409,2026-12-05T08:30:00Z,PGL Major,1w Team,MOUZ,series,moneyline,,1w Team,1w Team,,3.75,0
+2026-12-04T22:58:32Z,kambi_paf,1030101409,2026-12-05T08:30:00Z,PGL Major,1w Team,MOUZ,series,moneyline,,MOUZ,MOUZ,,1.24,0
+2026-12-04T22:58:32Z,kambi_paf,1030099489,2026-12-05T11:00:00Z,ROG Journey,Fnatic,BIG,series,moneyline,,Fnatic,Fnatic,,1.79,0
+2026-12-04T22:58:32Z,kambi_paf,1030099489,2026-12-05T11:00:00Z,ROG Journey,Fnatic,BIG,series,moneyline,,BIG,BIG,,1.98,0
+2026-12-04T22:58:32Z,kambi_paf,1030101420,2026-12-05T11:00:00Z,PGL Major,Aurora Gaming,Team Falcons,series,moneyline,,Aurora Gaming,Aurora Gaming,,2.3,0
+2026-12-04T22:58:32Z,kambi_paf,1030101420,2026-12-05T11:00:00Z,PGL Major,Aurora Gaming,Team Falcons,series,moneyline,,Team Falcons,Team Falcons,,1.57,0
+2026-12-04T22:58:32Z,kambi_paf,1030101400,2026-12-05T11:00:00Z,PGL Major,G2 Esports,Team Spirit,series,moneyline,,G2 Esports,G2 Esports,,3.1,0
+2026-12-04T22:58:32Z,kambi_paf,1030101400,2026-12-05T11:00:00Z,PGL Major,G2 Esports,Team Spirit,series,moneyline,,Team Spirit,Team Spirit,,1.34,0
