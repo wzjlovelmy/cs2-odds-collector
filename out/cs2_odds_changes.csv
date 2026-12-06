@@ -20827,3 +20827,285 @@ fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome
 2026-12-06T02:32:19Z,kambi_paf,1030111938,2026-12-06T10:00:00Z,ESL Challenger League OCE Cup,KZG,Staqued,series,moneyline,,Staqued,Staqued,,4.6,0
 2026-12-06T02:32:19Z,kambi_paf,1030111939,2026-12-06T10:00:00Z,ESL Challenger League OCE Cup,5dads,Zylic,series,moneyline,,5dads,5dads,,1.4,0
 2026-12-06T02:32:19Z,kambi_paf,1030111939,2026-12-06T10:00:00Z,ESL Challenger League OCE Cup,5dads,Zylic,series,moneyline,,Zylic,Zylic,,2.85,0
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,series,moneyline,,Ninjas in Pyjamas,home,-145,1.69,0
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,series,moneyline,,Legacy,away,+110,2.1,0
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,series,spread,-1.5,Ninjas in Pyjamas,home,+210,3.1,0
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,series,spread,1.5,Legacy,away,-285,1.3509,0
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map1,spread,2.5,Ninjas in Pyjamas,home,-170,1.5882,0
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map1,spread,-2.5,Legacy,away,+130,2.3,0
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,moneyline,,Ninjas in Pyjamas,home,-155,1.6452,0
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,moneyline,,Legacy,away,+120,2.2,0
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,spread,-2.5,Ninjas in Pyjamas,home,+105,2.05,0
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,spread,2.5,Legacy,away,-135,1.741,0
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,total,21.5,Over,over,-110,1.9091,0
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,total,21.5,Under,under,-120,1.8333,0
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map3,moneyline,,Ninjas in Pyjamas,home,-135,1.741,0
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map3,moneyline,,Legacy,away,+105,2.05,0
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,series,spread,1.5,Ninjas in Pyjamas,home,-425,1.2353,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,series,spread,-1.5,Legacy,away,+285,3.85,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map3,total,,Legacy  to Win and Over 22.5 Rounds,away,+275,3.75,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map3,total,,Legacy  to Win and Under 22.5 Rounds,away,+210,3.1,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map1,total,13.5,Over,over,-135,1.741,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map1,total,13.5,Under,under,-105,1.9524,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map1,total,15.5,Over,over,-110,1.9091,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map1,total,15.5,Under,under,-130,1.7692,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map1,total,14.5,Over,over,-130,1.7692,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map1,total,14.5,Under,under,-110,1.9091,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map1,total,13.5,Over,over,-120,1.8333,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map1,total,13.5,Under,under,-120,1.8333,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map1,total,15.5,Over,over,-105,1.9524,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map1,total,15.5,Under,under,-135,1.741,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map1,total,13.5,Over,over,-110,1.9091,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map1,total,13.5,Under,under,-130,1.7692,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map1,total,13.5,Over,over,-135,1.741,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map1,total,13.5,Under,under,-105,1.9524,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,total,13.5,Over,over,-135,1.741,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,total,13.5,Under,under,-105,1.9524,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,total,15.5,Over,over,-110,1.9091,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,total,15.5,Under,under,-130,1.7692,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,total,14.5,Over,over,-130,1.7692,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,total,14.5,Under,under,-110,1.9091,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,total,13.5,Over,over,-120,1.8333,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,total,13.5,Under,under,-120,1.8333,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,total,15.5,Over,over,-105,1.9524,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,total,15.5,Under,under,-135,1.741,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,total,13.5,Over,over,-110,1.9091,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,total,13.5,Under,under,-130,1.7692,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,total,13.5,Over,over,-135,1.741,1
+2026-12-06T10:54:03Z,bovada,34588004,2026-12-06T06:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Ninjas in Pyjamas,Legacy,map2,total,13.5,Under,under,-105,1.9524,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,series,moneyline,,Natus Vincere,home,-205,1.4878,0
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,series,moneyline,,Team AURORA,away,+155,2.55,0
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map1,moneyline,,Natus Vincere,home,-150,1.6667,0
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map1,moneyline,,Team AURORA,away,+115,2.15,0
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map1,spread,-2.5,Natus Vincere,home,+105,2.05,0
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map1,spread,2.5,Team AURORA,away,-135,1.741,0
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map1,total,21.5,Over,over,-115,1.87,0
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map1,total,21.5,Under,under,-115,1.87,0
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map2,moneyline,,Natus Vincere,home,-200,1.5,0
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map2,moneyline,,Team AURORA,away,+150,2.5,0
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map2,spread,-2.5,Natus Vincere,home,-120,1.8333,0
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map2,spread,2.5,Team AURORA,away,-110,1.9091,0
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map3,moneyline,,Natus Vincere,home,-165,1.6061,0
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map3,moneyline,,Team AURORA,away,+125,2.25,0
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map3,spread,-2.5,Natus Vincere,home,-115,1.87,0
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map3,spread,2.5,Team AURORA,away,-115,1.87,0
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map1,total,11.5,Over,over,-110,1.9091,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map1,total,11.5,Under,under,-130,1.7692,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map1,total,15.5,Over,over,-120,1.8333,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map1,total,15.5,Under,under,-120,1.8333,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map1,total,10.5,Over,over,-140,1.7143,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map1,total,10.5,Under,under,EVEN,2.0,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map1,total,15.5,Over,over,-110,1.9091,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map1,total,15.5,Under,under,-130,1.7692,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map1,total,13.5,Over,over,-120,1.8333,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map1,total,13.5,Under,under,-120,1.8333,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map2,total,11.5,Over,over,-110,1.9091,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map2,total,11.5,Under,under,-130,1.7692,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map2,total,15.5,Over,over,-120,1.8333,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map2,total,15.5,Under,under,-120,1.8333,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map2,total,10.5,Over,over,-140,1.7143,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map2,total,10.5,Under,under,EVEN,2.0,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map2,total,15.5,Over,over,-110,1.9091,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map2,total,15.5,Under,under,-130,1.7692,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map2,total,13.5,Over,over,-120,1.8333,1
+2026-12-06T10:54:03Z,bovada,34596806,2026-12-06T08:30:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,Natus Vincere,Team AURORA,map2,total,13.5,Under,under,-120,1.8333,1
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,series,moneyline,,MOUZ,home,-105,1.9524,0
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,series,moneyline,,Team Spirit,away,-125,1.8,0
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map1,spread,2.5,MOUZ,home,-135,1.741,0
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map1,spread,-2.5,Team Spirit,away,+105,2.05,0
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map2,moneyline,,MOUZ,home,-125,1.8,0
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map2,moneyline,,Team Spirit,away,-105,1.9524,0
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map1,total,14.5,Over,over,-125,1.8,1
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map1,total,14.5,Under,under,-115,1.87,1
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map1,total,14.5,Over,over,-110,1.9091,1
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map1,total,14.5,Under,under,-130,1.7692,1
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map1,total,12.5,Over,over,-115,1.87,1
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map1,total,12.5,Under,under,-125,1.8,1
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map1,total,14.5,Over,over,-130,1.7692,1
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map1,total,14.5,Under,under,-110,1.9091,1
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map2,total,14.5,Over,over,-125,1.8,1
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map2,total,14.5,Under,under,-115,1.87,1
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map2,total,14.5,Over,over,-110,1.9091,1
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map2,total,14.5,Under,under,-130,1.7692,1
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map2,total,12.5,Over,over,-115,1.87,1
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map2,total,12.5,Under,under,-125,1.8,1
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map2,total,14.5,Over,over,-130,1.7692,1
+2026-12-06T10:54:03Z,bovada,34595206,2026-12-06T11:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,MOUZ,Team Spirit,map2,total,14.5,Under,under,-110,1.9091,1
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,series,moneyline,,TheOne,home,+265,3.65,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,series,moneyline,,Vitality,away,-385,1.26,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,series,spread,1.5,TheOne,home,-125,1.8,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,series,spread,-1.5,Vitality,away,-105,1.9524,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,series,total,2.5,Over,over,+120,2.2,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,series,total,2.5,Under,under,-155,1.6452,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,map1,moneyline,,TheOne,home,+220,3.2,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,map1,moneyline,,Vitality,away,-300,1.3333,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,map1,spread,3.5,TheOne,home,-110,1.9091,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,map1,spread,-3.5,Vitality,away,-120,1.8333,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,map1,total,20.5,Over,over,-135,1.741,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,map1,total,20.5,Under,under,+105,2.05,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,map2,moneyline,,TheOne,home,+175,2.75,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,map2,moneyline,,Vitality,away,-230,1.4348,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,map2,spread,3.5,TheOne,home,-130,1.7692,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,map2,spread,-3.5,Vitality,away,EVEN,2.0,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,map2,total,21.5,Over,over,+105,2.05,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,map2,total,21.5,Under,under,-135,1.741,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,map3,moneyline,,TheOne,home,+185,2.85,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,map3,moneyline,,Vitality,away,-250,1.4,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,map3,spread,3.5,TheOne,home,-120,1.8333,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,map3,spread,-3.5,Vitality,away,-110,1.9091,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,map3,total,21.5,Over,over,+105,2.05,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,map3,total,21.5,Under,under,-135,1.741,0
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,series,spread,-1.5,TheOne,home,+500,6.0,1
+2026-12-06T10:54:03Z,bovada,34595425,2026-12-10T12:00:00Z,PGL Singapore '26 / Counter-Strike 2 / Esports,TheOne,Vitality,series,spread,1.5,Vitality,away,-900,1.1111,1
+2026-12-06T10:54:03Z,bovada,34576813,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Dendele Cs,Shinden,series,moneyline,,Dendele Cs,home,-275,1.3636,0
+2026-12-06T10:54:03Z,bovada,34576813,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Dendele Cs,Shinden,series,moneyline,,Shinden,away,+200,3.0,0
+2026-12-06T10:54:03Z,bovada,34576813,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Dendele Cs,Shinden,series,spread,-1.5,Dendele Cs,home,+105,2.05,0
+2026-12-06T10:54:03Z,bovada,34576813,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Dendele Cs,Shinden,series,spread,1.5,Shinden,away,-135,1.741,0
+2026-12-06T10:54:03Z,bovada,34576813,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Dendele Cs,Shinden,series,total,2.5,Over,over,+120,2.2,0
+2026-12-06T10:54:03Z,bovada,34576813,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Dendele Cs,Shinden,series,total,2.5,Under,under,-155,1.6452,0
+2026-12-06T10:54:03Z,bovada,34576813,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Dendele Cs,Shinden,map1,moneyline,,Dendele Cs,home,-210,1.4762,0
+2026-12-06T10:54:03Z,bovada,34576813,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Dendele Cs,Shinden,map1,moneyline,,Shinden,away,+160,2.6,0
+2026-12-06T10:54:03Z,bovada,34576813,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Dendele Cs,Shinden,map1,total,21.5,Over,over,+105,2.05,0
+2026-12-06T10:54:03Z,bovada,34576813,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Dendele Cs,Shinden,map1,total,21.5,Under,under,-135,1.741,0
+2026-12-06T10:54:03Z,bovada,34576813,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Dendele Cs,Shinden,map2,moneyline,,Dendele Cs,home,-210,1.4762,0
+2026-12-06T10:54:03Z,bovada,34576813,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Dendele Cs,Shinden,map2,moneyline,,Shinden,away,+160,2.6,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,series,moneyline,,paiN Gaming,home,-220,1.4545,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,series,moneyline,,Turma do Pagode,away,+165,2.65,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,series,spread,-1.5,paiN Gaming,home,+135,2.35,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,series,spread,1.5,Turma do Pagode,away,-175,1.5714,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,series,total,2.5,Over,over,+110,2.1,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,series,total,2.5,Under,under,-145,1.69,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,map1,moneyline,,paiN Gaming,home,-185,1.5405,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,map1,moneyline,,Turma do Pagode,away,+140,2.4,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,map1,spread,-2.5,paiN Gaming,home,EVEN,2.0,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,map1,spread,2.5,Turma do Pagode,away,-130,1.7692,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,map1,total,21.5,Over,over,EVEN,2.0,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,map1,total,21.5,Under,under,-130,1.7692,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,map2,moneyline,,paiN Gaming,home,-185,1.5405,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,map2,moneyline,,Turma do Pagode,away,+140,2.4,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,map2,spread,-2.5,paiN Gaming,home,-135,1.741,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,map2,spread,2.5,Turma do Pagode,away,+105,2.05,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,map2,total,21.5,Over,over,EVEN,2.0,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,map2,total,21.5,Under,under,-130,1.7692,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,map3,moneyline,,paiN Gaming,home,-170,1.5882,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,map3,moneyline,,Turma do Pagode,away,+130,2.3,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,map3,spread,-2.5,paiN Gaming,home,-115,1.87,0
+2026-12-06T10:54:03Z,bovada,34577595,2026-12-06T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,paiN Gaming,Turma do Pagode,map3,spread,2.5,Turma do Pagode,away,-115,1.87,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,series,moneyline,,Xmeta,home,-190,1.5263,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,series,moneyline,,GenOne,away,+145,2.45,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,series,spread,-1.5,Xmeta,home,+175,2.75,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,series,spread,1.5,GenOne,away,-230,1.4348,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,series,total,2.5,Over,over,+105,2.05,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,series,total,2.5,Under,under,-135,1.741,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,map1,moneyline,,Xmeta,home,-165,1.6061,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,map1,moneyline,,GenOne,away,+125,2.25,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,map1,spread,-2.5,Xmeta,home,EVEN,2.0,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,map1,spread,2.5,GenOne,away,-130,1.7692,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,map1,total,21.5,Over,over,-110,1.9091,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,map1,total,21.5,Under,under,-120,1.8333,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,map2,moneyline,,Xmeta,home,-165,1.6061,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,map2,moneyline,,GenOne,away,+125,2.25,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,map2,spread,-2.5,Xmeta,home,EVEN,2.0,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,map2,spread,2.5,GenOne,away,-130,1.7692,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,map2,total,21.5,Over,over,-110,1.9091,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,map2,total,21.5,Under,under,-120,1.8333,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,map3,moneyline,,Xmeta,home,-155,1.6452,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,map3,moneyline,,GenOne,away,+120,2.2,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,map3,spread,-2.5,Xmeta,home,EVEN,2.0,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,map3,spread,2.5,GenOne,away,-130,1.7692,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,map3,total,21.5,Over,over,-110,1.9091,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,map3,total,21.5,Under,under,-120,1.8333,0
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,series,spread,1.5,Xmeta,home,-500,1.2,1
+2026-12-06T10:54:03Z,bovada,34605213,2026-12-06T09:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Xmeta,GenOne,series,spread,-1.5,GenOne,away,+325,4.25,1
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,series,moneyline,,Whitebit Team,home,+115,2.15,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,series,moneyline,,Luntiki,away,-150,1.6667,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,series,spread,1.5,Whitebit Team,home,-260,1.3846,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,series,spread,-1.5,Luntiki,away,+190,2.9,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,series,total,2.5,Over,over,EVEN,2.0,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,series,total,2.5,Under,under,-130,1.7692,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,map1,moneyline,,Whitebit Team,home,+105,2.05,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,map1,moneyline,,Luntiki,away,-135,1.741,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,map1,spread,2.5,Whitebit Team,home,-145,1.69,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,map1,spread,-2.5,Luntiki,away,+110,2.1,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,map1,total,21.5,Over,over,-115,1.87,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,map1,total,21.5,Under,under,-115,1.87,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,map2,moneyline,,Whitebit Team,home,+105,2.05,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,map2,moneyline,,Luntiki,away,-135,1.741,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,map2,spread,2.5,Whitebit Team,home,-145,1.69,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,map2,spread,-2.5,Luntiki,away,+110,2.1,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,map2,total,21.5,Over,over,-115,1.87,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,map2,total,21.5,Under,under,-115,1.87,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,map3,moneyline,,Whitebit Team,home,EVEN,2.0,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,map3,moneyline,,Luntiki,away,-130,1.7692,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,map3,spread,2.5,Whitebit Team,home,-150,1.6667,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,map3,spread,-2.5,Luntiki,away,+115,2.15,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,map3,total,21.5,Over,over,-115,1.87,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,map3,total,21.5,Under,under,-115,1.87,0
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,series,spread,-1.5,Whitebit Team,home,+290,3.9,1
+2026-12-06T10:54:03Z,bovada,34606012,2026-12-06T12:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Whitebit Team,Luntiki,series,spread,1.5,Luntiki,away,-435,1.2299,1
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,series,moneyline,,Nuclear Tigeres,home,-145,1.69,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,series,moneyline,,Team 33,away,+110,2.1,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,series,spread,-1.5,Nuclear Tigeres,home,+210,3.1,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,series,spread,1.5,Team 33,away,-285,1.3509,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,series,total,2.5,Over,over,-110,1.9091,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,series,total,2.5,Under,under,-120,1.8333,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,map1,moneyline,,Nuclear Tigeres,home,-130,1.7692,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,map1,moneyline,,Team 33,away,EVEN,2.0,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,map1,spread,-2.5,Nuclear Tigeres,home,+115,2.15,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,map1,spread,2.5,Team 33,away,-150,1.6667,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,map1,total,21.5,Over,over,-115,1.87,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,map1,total,21.5,Under,under,-115,1.87,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,map2,moneyline,,Nuclear Tigeres,home,-130,1.7692,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,map2,moneyline,,Team 33,away,EVEN,2.0,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,map2,spread,-2.5,Nuclear Tigeres,home,+115,2.15,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,map2,spread,2.5,Team 33,away,-150,1.6667,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,map2,total,21.5,Over,over,-115,1.87,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,map2,total,21.5,Under,under,-115,1.87,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,map3,moneyline,,Nuclear Tigeres,home,-130,1.7692,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,map3,moneyline,,Team 33,away,EVEN,2.0,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,map3,spread,-2.5,Nuclear Tigeres,home,+115,2.15,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,map3,spread,2.5,Team 33,away,-150,1.6667,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,map3,total,21.5,Over,over,-115,1.87,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,map3,total,21.5,Under,under,-115,1.87,0
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,series,spread,1.5,Nuclear Tigeres,home,-375,1.2667,1
+2026-12-06T10:54:03Z,bovada,34608002,2026-12-06T15:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Nuclear Tigeres,Team 33,series,spread,-1.5,Team 33,away,+260,3.6,1
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,series,moneyline,,Infinite,home,+130,2.3,0
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,series,moneyline,,Unity Esports,away,-170,1.5882,0
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,series,spread,1.5,Infinite,home,-240,1.4167,0
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,series,spread,-1.5,Unity Esports,away,+180,2.8,0
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,series,total,2.5,Over,over,-105,1.9524,0
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,series,total,2.5,Under,under,-125,1.8,0
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,map1,moneyline,,Infinite,home,+115,2.15,0
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,map1,moneyline,,Unity Esports,away,-150,1.6667,0
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,map1,spread,2.5,Infinite,home,-135,1.741,0
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,map1,spread,-2.5,Unity Esports,away,+105,2.05,0
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,map2,moneyline,,Infinite,home,+115,2.15,0
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,map2,moneyline,,Unity Esports,away,-150,1.6667,0
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,map2,spread,2.5,Infinite,home,-135,1.741,0
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,map2,spread,-2.5,Unity Esports,away,+105,2.05,0
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,map3,moneyline,,Infinite,home,+115,2.15,0
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,map3,moneyline,,Unity Esports,away,-150,1.6667,0
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,map3,spread,2.5,Infinite,home,-125,1.8,0
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,map3,spread,-2.5,Unity Esports,away,-105,1.9524,0
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,series,spread,-1.5,Infinite,home,+315,4.15,1
+2026-12-06T10:54:03Z,bovada,34611636,2026-12-06T18:00:00Z,Series 15 / CCT Europe / Counter-Strike 2 / Esports,Infinite,Unity Esports,series,spread,1.5,Unity Esports,away,-475,1.2105,1
+2026-12-06T10:54:03Z,bovada,34563025,2026-12-07T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Fire Flux,Glitch,series,moneyline,,Fire Flux,home,-185,1.5405,0
+2026-12-06T10:54:03Z,bovada,34563025,2026-12-07T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Fire Flux,Glitch,series,moneyline,,Glitch,away,+140,2.4,0
+2026-12-06T10:54:03Z,bovada,34563025,2026-12-07T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Fire Flux,Glitch,series,spread,-1.5,Fire Flux,home,+165,2.65,0
+2026-12-06T10:54:03Z,bovada,34563025,2026-12-07T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Fire Flux,Glitch,series,spread,1.5,Glitch,away,-220,1.4545,0
+2026-12-06T10:54:03Z,bovada,34563025,2026-12-07T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Fire Flux,Glitch,map1,moneyline,,Fire Flux,home,-165,1.6061,0
+2026-12-06T10:54:03Z,bovada,34563025,2026-12-07T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Fire Flux,Glitch,map1,moneyline,,Glitch,away,+125,2.25,0
+2026-12-06T10:54:03Z,bovada,34563025,2026-12-07T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Fire Flux,Glitch,map1,spread,-2.5,Fire Flux,home,+105,2.05,0
+2026-12-06T10:54:03Z,bovada,34563025,2026-12-07T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Fire Flux,Glitch,map1,spread,2.5,Glitch,away,-135,1.741,0
+2026-12-06T10:54:03Z,bovada,34563025,2026-12-07T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Fire Flux,Glitch,map2,moneyline,,Fire Flux,home,-165,1.6061,0
+2026-12-06T10:54:03Z,bovada,34563025,2026-12-07T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Fire Flux,Glitch,map2,moneyline,,Glitch,away,+125,2.25,0
+2026-12-06T10:54:03Z,bovada,34563025,2026-12-07T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Fire Flux,Glitch,map2,spread,-2.5,Fire Flux,home,+105,2.05,0
+2026-12-06T10:54:03Z,bovada,34563025,2026-12-07T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Fire Flux,Glitch,map2,spread,2.5,Glitch,away,-135,1.741,0
+2026-12-06T10:54:03Z,kambi_paf,1030111555,2026-12-06T10:00:00Z,PGL Major,Natus Vincere,Aurora Gaming,series,moneyline,,Aurora Gaming,Aurora Gaming,,5.4,0
+2026-12-06T10:54:03Z,kambi_paf,1030111555,2026-12-06T10:00:00Z,PGL Major,Natus Vincere,Aurora Gaming,series,moneyline,,Natus Vincere,Natus Vincere,,1.13,0
+2026-12-06T10:54:03Z,kambi_paf,1030111548,2026-12-06T12:00:00Z,PGL Major,MOUZ,Team Spirit,series,moneyline,,MOUZ,MOUZ,,2.04,0
+2026-12-06T10:54:03Z,kambi_paf,1030111548,2026-12-06T12:00:00Z,PGL Major,MOUZ,Team Spirit,series,moneyline,,Team Spirit,Team Spirit,,1.74,0
+2026-12-06T10:54:03Z,kambi_paf,1030113509,2026-12-06T15:00:00Z,CCT European Series 15,Nuclear TigeRES,BET-M 33,series,moneyline,,Nuclear TigeRES,Nuclear TigeRES,,1.67,0
+2026-12-06T10:54:03Z,kambi_paf,1030113509,2026-12-06T15:00:00Z,CCT European Series 15,Nuclear TigeRES,BET-M 33,series,moneyline,,BET-M 33,BET-M 33,,2.1,0
+2026-12-06T10:54:03Z,kambi_paf,1030114585,2026-12-06T18:00:00Z,CCT European Series 15,Infinite Gaming,UNiTY Esports,series,moneyline,,Infinite Gaming,Infinite Gaming,,2.25,0
+2026-12-06T10:54:03Z,kambi_paf,1030114585,2026-12-06T18:00:00Z,CCT European Series 15,Infinite Gaming,UNiTY Esports,series,moneyline,,UNiTY Esports,UNiTY Esports,,1.58,0
