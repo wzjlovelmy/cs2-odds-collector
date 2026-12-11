@@ -97,3 +97,4 @@
 {"ts": "2026-12-09T19:14:22Z", "rows": 412, "changed": 172, "metas": [{"source": "bovada", "status": 200, "events": 9, "rows": 382}, {"source": "kambi", "status": 200, "events": 15, "rows": 30}]}
 {"ts": "2026-12-10T08:19:16Z", "rows": 418, "changed": 52, "metas": [{"source": "bovada", "status": 200, "events": 9, "rows": 382}, {"source": "kambi", "status": 200, "events": 18, "rows": 36}]}
 {"ts": "2026-12-11T01:47:26Z", "rows": 332, "changed": 232, "metas": [{"source": "bovada", "status": 200, "events": 10, "rows": 332}, {"source": "kambi", "status": 410, "rows": 0}]}
+{"ts": "2026-12-11T17:32:50Z", "rows": 136, "changed": 86, "metas": [{"source": "bovada", "status": 200, "events": 4, "rows": 126}, {"source": "kambi", "status": 200, "events": 6, "rows": 10}]}
