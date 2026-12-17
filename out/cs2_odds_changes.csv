@@ -25024,3 +25024,81 @@ fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome
 2026-12-16T18:24:15Z,kambi_paf,1030241322,2026-12-16T21:45:00Z,Roman Imperium Cup,FC Famalicão Esports,ABT,series,moneyline,,ABT,ABT,,2.55,0
 2026-12-16T18:24:15Z,kambi_paf,1030241317,2026-12-16T22:00:00Z,Roman Imperium Cup,ABT,SemperFi,series,moneyline,,ABT,ABT,,2.18,0
 2026-12-16T18:24:15Z,kambi_paf,1030241317,2026-12-16T22:00:00Z,Roman Imperium Cup,ABT,SemperFi,series,moneyline,,SemperFi,SemperFi,,1.65,0
+2026-12-17T00:27:42Z,bovada,35049208,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,B8,Monte,series,moneyline,,B8,home,-200,1.5,0
+2026-12-17T00:27:42Z,bovada,35049208,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,B8,Monte,series,moneyline,,Monte,away,+150,2.5,0
+2026-12-17T00:27:42Z,bovada,35049208,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,B8,Monte,series,total,2.5,Over,over,EVEN,2.0,0
+2026-12-17T00:27:42Z,bovada,35049208,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,B8,Monte,series,total,2.5,Under,under,-130,1.7692,0
+2026-12-17T00:27:42Z,bovada,35049208,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,B8,Monte,map1,moneyline,,B8,home,-145,1.69,0
+2026-12-17T00:27:42Z,bovada,35049208,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,B8,Monte,map1,moneyline,,Monte,away,+110,2.1,0
+2026-12-17T00:27:42Z,bovada,35049208,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,B8,Monte,map2,moneyline,,B8,home,-190,1.5263,0
+2026-12-17T00:27:42Z,bovada,35049208,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,B8,Monte,map2,moneyline,,Monte,away,+145,2.45,0
+2026-12-17T00:27:42Z,bovada,35049208,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,B8,Monte,map3,moneyline,,B8,home,-165,1.6061,0
+2026-12-17T00:27:42Z,bovada,35049208,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,B8,Monte,map3,moneyline,,Monte,away,+125,2.25,0
+2026-12-17T00:27:42Z,bovada,35049003,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Envy,Eternal Fire,series,moneyline,,Envy,home,+105,2.05,0
+2026-12-17T00:27:42Z,bovada,35049003,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Envy,Eternal Fire,series,moneyline,,Eternal Fire,away,-135,1.741,0
+2026-12-17T00:27:42Z,bovada,35049003,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Envy,Eternal Fire,series,total,2.5,Over,over,EVEN,2.0,0
+2026-12-17T00:27:42Z,bovada,35049003,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Envy,Eternal Fire,series,total,2.5,Under,under,-130,1.7692,0
+2026-12-17T00:27:42Z,bovada,35049003,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Envy,Eternal Fire,map1,moneyline,,Envy,home,-110,1.9091,0
+2026-12-17T00:27:42Z,bovada,35049003,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Envy,Eternal Fire,map1,moneyline,,Eternal Fire,away,-120,1.8333,0
+2026-12-17T00:27:42Z,bovada,35049003,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Envy,Eternal Fire,map2,moneyline,,Envy,home,+110,2.1,0
+2026-12-17T00:27:42Z,bovada,35049003,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Envy,Eternal Fire,map2,moneyline,,Eternal Fire,away,-145,1.69,0
+2026-12-17T00:27:42Z,bovada,35049003,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Envy,Eternal Fire,map3,moneyline,,Envy,home,EVEN,2.0,0
+2026-12-17T00:27:42Z,bovada,35049003,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Envy,Eternal Fire,map3,moneyline,,Eternal Fire,away,-130,1.7692,0
+2026-12-17T00:27:42Z,bovada,35049211,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Luminosity,Hype Tech,series,moneyline,,Luminosity,home,-550,1.1818,0
+2026-12-17T00:27:42Z,bovada,35049211,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Luminosity,Hype Tech,series,moneyline,,Hype Tech,away,+350,4.5,0
+2026-12-17T00:27:42Z,bovada,35049211,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Luminosity,Hype Tech,series,total,2.5,Over,over,+130,2.3,0
+2026-12-17T00:27:42Z,bovada,35049211,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Luminosity,Hype Tech,series,total,2.5,Under,under,-170,1.5882,0
+2026-12-17T00:27:42Z,bovada,35049211,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Luminosity,Hype Tech,map1,moneyline,,Luminosity,home,-275,1.3636,0
+2026-12-17T00:27:42Z,bovada,35049211,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Luminosity,Hype Tech,map1,moneyline,,Hype Tech,away,+200,3.0,0
+2026-12-17T00:27:42Z,bovada,35049211,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Luminosity,Hype Tech,map2,moneyline,,Luminosity,home,-385,1.26,0
+2026-12-17T00:27:42Z,bovada,35049211,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Luminosity,Hype Tech,map2,moneyline,,Hype Tech,away,+265,3.65,0
+2026-12-17T00:27:42Z,bovada,35049211,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Luminosity,Hype Tech,map3,moneyline,,Luminosity,home,-300,1.3333,0
+2026-12-17T00:27:42Z,bovada,35049211,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,Luminosity,Hype Tech,map3,moneyline,,Hype Tech,away,+220,3.2,0
+2026-12-17T00:27:42Z,bovada,35049209,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,STATE,Balkan Outlaws,series,moneyline,,STATE,home,-750,1.1333,0
+2026-12-17T00:27:42Z,bovada,35049209,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,STATE,Balkan Outlaws,series,moneyline,,Balkan Outlaws,away,+450,5.5,0
+2026-12-17T00:27:42Z,bovada,35049209,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,STATE,Balkan Outlaws,series,total,2.5,Over,over,+180,2.8,0
+2026-12-17T00:27:42Z,bovada,35049209,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,STATE,Balkan Outlaws,series,total,2.5,Under,under,-240,1.4167,0
+2026-12-17T00:27:42Z,bovada,35049209,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,STATE,Balkan Outlaws,map1,moneyline,,STATE,home,-325,1.3077,0
+2026-12-17T00:27:42Z,bovada,35049209,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,STATE,Balkan Outlaws,map1,moneyline,,Balkan Outlaws,away,+230,3.3,0
+2026-12-17T00:27:42Z,bovada,35049209,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,STATE,Balkan Outlaws,map2,moneyline,,STATE,home,-460,1.2174,0
+2026-12-17T00:27:42Z,bovada,35049209,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,STATE,Balkan Outlaws,map2,moneyline,,Balkan Outlaws,away,+305,4.05,0
+2026-12-17T00:27:42Z,bovada,35049209,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,STATE,Balkan Outlaws,map3,moneyline,,STATE,home,-425,1.2353,0
+2026-12-17T00:27:42Z,bovada,35049209,2026-12-17T12:00:00Z,DraculaN / Counter-Strike 2 / Esports,STATE,Balkan Outlaws,map3,moneyline,,Balkan Outlaws,away,+285,3.85,0
+2026-12-17T00:27:42Z,bovada,34944599,2026-12-17T02:00:00Z,North America / ESL Challenger League / Counter-Strike 2 / Esports,Team Voca,Chicken Coop,map1,moneyline,,Team Voca,home,-500,1.2,0
+2026-12-17T00:27:42Z,bovada,34944599,2026-12-17T02:00:00Z,North America / ESL Challenger League / Counter-Strike 2 / Esports,Team Voca,Chicken Coop,map1,moneyline,,Chicken Coop,away,+325,4.25,0
+2026-12-17T00:27:42Z,bovada,34944599,2026-12-17T02:00:00Z,North America / ESL Challenger League / Counter-Strike 2 / Esports,Team Voca,Chicken Coop,map2,moneyline,,Team Voca,home,-485,1.2062,0
+2026-12-17T00:27:42Z,bovada,34944599,2026-12-17T02:00:00Z,North America / ESL Challenger League / Counter-Strike 2 / Esports,Team Voca,Chicken Coop,map2,moneyline,,Chicken Coop,away,+320,4.2,0
+2026-12-17T00:27:42Z,bovada,34944997,2026-12-18T02:00:00Z,North America / ESL Challenger League / Counter-Strike 2 / Esports,Marsborne,Lag Gaming,series,moneyline,,Marsborne,home,-170,1.5882,0
+2026-12-17T00:27:42Z,bovada,34944997,2026-12-18T02:00:00Z,North America / ESL Challenger League / Counter-Strike 2 / Esports,Marsborne,Lag Gaming,series,moneyline,,Lag Gaming,away,+130,2.3,0
+2026-12-17T00:27:42Z,bovada,34944997,2026-12-18T02:00:00Z,North America / ESL Challenger League / Counter-Strike 2 / Esports,Marsborne,Lag Gaming,map1,moneyline,,Marsborne,home,-145,1.69,0
+2026-12-17T00:27:42Z,bovada,34944997,2026-12-18T02:00:00Z,North America / ESL Challenger League / Counter-Strike 2 / Esports,Marsborne,Lag Gaming,map1,moneyline,,Lag Gaming,away,+110,2.1,0
+2026-12-17T00:27:42Z,bovada,34944997,2026-12-18T02:00:00Z,North America / ESL Challenger League / Counter-Strike 2 / Esports,Marsborne,Lag Gaming,map2,moneyline,,Marsborne,home,-145,1.69,0
+2026-12-17T00:27:42Z,bovada,34944997,2026-12-18T02:00:00Z,North America / ESL Challenger League / Counter-Strike 2 / Esports,Marsborne,Lag Gaming,map2,moneyline,,Lag Gaming,away,+110,2.1,0
+2026-12-17T00:27:42Z,bovada,34944997,2026-12-18T02:00:00Z,North America / ESL Challenger League / Counter-Strike 2 / Esports,Marsborne,Lag Gaming,map3,moneyline,,Marsborne,home,-145,1.69,0
+2026-12-17T00:27:42Z,bovada,34944997,2026-12-18T02:00:00Z,North America / ESL Challenger League / Counter-Strike 2 / Esports,Marsborne,Lag Gaming,map3,moneyline,,Lag Gaming,away,+110,2.1,0
+2026-12-17T00:27:42Z,bovada,35044611,2026-12-17T14:00:00Z,Europe / ESL Challenger League / Counter-Strike 2 / Esports,Fnatic,Magic,series,moneyline,,Fnatic,home,-150,1.6667,0
+2026-12-17T00:27:42Z,bovada,35044611,2026-12-17T14:00:00Z,Europe / ESL Challenger League / Counter-Strike 2 / Esports,Fnatic,Magic,series,moneyline,,Magic,away,+115,2.15,0
+2026-12-17T00:27:42Z,bovada,35044611,2026-12-17T14:00:00Z,Europe / ESL Challenger League / Counter-Strike 2 / Esports,Fnatic,Magic,series,total,2.5,Over,over,-105,1.9524,0
+2026-12-17T00:27:42Z,bovada,35044611,2026-12-17T14:00:00Z,Europe / ESL Challenger League / Counter-Strike 2 / Esports,Fnatic,Magic,series,total,2.5,Under,under,-125,1.8,0
+2026-12-17T00:27:42Z,bovada,35044611,2026-12-17T14:00:00Z,Europe / ESL Challenger League / Counter-Strike 2 / Esports,Fnatic,Magic,map1,moneyline,,Fnatic,home,-120,1.8333,0
+2026-12-17T00:27:42Z,bovada,35044611,2026-12-17T14:00:00Z,Europe / ESL Challenger League / Counter-Strike 2 / Esports,Fnatic,Magic,map1,moneyline,,Magic,away,-110,1.9091,0
+2026-12-17T00:27:42Z,bovada,35044611,2026-12-17T14:00:00Z,Europe / ESL Challenger League / Counter-Strike 2 / Esports,Fnatic,Magic,map2,moneyline,,Fnatic,home,-150,1.6667,0
+2026-12-17T00:27:42Z,bovada,35044611,2026-12-17T14:00:00Z,Europe / ESL Challenger League / Counter-Strike 2 / Esports,Fnatic,Magic,map2,moneyline,,Magic,away,+115,2.15,0
+2026-12-17T00:27:42Z,bovada,35044611,2026-12-17T14:00:00Z,Europe / ESL Challenger League / Counter-Strike 2 / Esports,Fnatic,Magic,map3,moneyline,,Fnatic,home,-145,1.69,0
+2026-12-17T00:27:42Z,bovada,35044611,2026-12-17T14:00:00Z,Europe / ESL Challenger League / Counter-Strike 2 / Esports,Fnatic,Magic,map3,moneyline,,Magic,away,+110,2.1,0
+2026-12-17T00:27:42Z,bovada,34939196,2026-12-17T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Barca eSports,Imperial,series,moneyline,,Barca eSports,home,+230,3.3,0
+2026-12-17T00:27:42Z,bovada,34939196,2026-12-17T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Barca eSports,Imperial,series,moneyline,,Imperial,away,-325,1.3077,0
+2026-12-17T00:27:42Z,bovada,34939196,2026-12-17T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Barca eSports,Imperial,series,total,2.5,Over,over,+125,2.25,0
+2026-12-17T00:27:42Z,bovada,34939196,2026-12-17T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Barca eSports,Imperial,series,total,2.5,Under,under,-165,1.6061,0
+2026-12-17T00:27:42Z,bovada,34939196,2026-12-17T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Barca eSports,Imperial,map1,moneyline,,Barca eSports,home,+190,2.9,0
+2026-12-17T00:27:42Z,bovada,34939196,2026-12-17T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Barca eSports,Imperial,map1,moneyline,,Imperial,away,-260,1.3846,0
+2026-12-17T00:27:42Z,bovada,34939196,2026-12-17T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Barca eSports,Imperial,map2,moneyline,,Barca eSports,home,+185,2.85,0
+2026-12-17T00:27:42Z,bovada,34939196,2026-12-17T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Barca eSports,Imperial,map2,moneyline,,Imperial,away,-250,1.4,0
+2026-12-17T00:27:42Z,bovada,34939196,2026-12-17T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Barca eSports,Imperial,map3,moneyline,,Barca eSports,home,+175,2.75,0
+2026-12-17T00:27:42Z,bovada,34939196,2026-12-17T22:00:00Z,South America / ESL Challenger League / Counter-Strike 2 / Esports,Barca eSports,Imperial,map3,moneyline,,Imperial,away,-230,1.4348,0
+2026-12-17T00:27:42Z,kambi_paf,1030243032,2026-12-17T05:00:00Z,eXTREMESLAND,Nora,Stallions,series,moneyline,,Stallions,Stallions,,2.32,0
+2026-12-17T00:27:42Z,kambi_paf,1030243032,2026-12-17T05:00:00Z,eXTREMESLAND,Nora,Stallions,series,moneyline,,Nora,Nora,,1.58,0
+2026-12-17T00:27:42Z,kambi_paf,1030207637,2026-12-17T09:00:00Z,European Pro League,Phantom,Donstu Esports,series,moneyline,,Phantom,Phantom,,1.23,0
+2026-12-17T00:27:42Z,kambi_paf,1030207637,2026-12-17T09:00:00Z,European Pro League,Phantom,Donstu Esports,series,moneyline,,Donstu Esports,Donstu Esports,,3.85,0
+2026-12-17T00:27:42Z,kambi_paf,1030226540,2026-12-17T10:00:00Z,ESL Challenger League APAC,NEXVOID,TyLoo,series,moneyline,,NEXVOID,NEXVOID,,3.65,0
+2026-12-17T00:27:42Z,kambi_paf,1030226540,2026-12-17T10:00:00Z,ESL Challenger League APAC,NEXVOID,TyLoo,series,moneyline,,TyLoo,TyLoo,,1.26,0
