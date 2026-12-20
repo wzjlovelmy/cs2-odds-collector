@@ -27545,3 +27545,39 @@ fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome
 2026-12-20T02:05:48Z,bovada,35161604,2026-12-19T16:00:00Z,Roman Imperium Cup X / Counter-Strike 2 / Esports,sAw,BIG OMEN Academy,map2,moneyline,,BIG OMEN Academy,away,+2400,25.0,0
 2026-12-20T02:05:48Z,kambi_paf,1030275940,2026-12-20T07:00:00Z,eXTREMESLAND,FlyQuest,BC.Game Esports,series,moneyline,,FlyQuest,FlyQuest,,1.77,0
 2026-12-20T02:05:48Z,kambi_paf,1030275940,2026-12-20T07:00:00Z,eXTREMESLAND,FlyQuest,BC.Game Esports,series,moneyline,,BC.Game Esports,BC.Game Esports,,2.0,0
+2026-12-20T08:05:11Z,bovada,35174217,2026-12-20T14:00:00Z,DraculaN / Counter-Strike 2 / Esports,Inner Circle,B8,series,moneyline,,Inner Circle,home,+125,2.25,0
+2026-12-20T08:05:11Z,bovada,35174217,2026-12-20T14:00:00Z,DraculaN / Counter-Strike 2 / Esports,Inner Circle,B8,series,moneyline,,B8,away,-165,1.6061,0
+2026-12-20T08:05:11Z,bovada,35174217,2026-12-20T14:00:00Z,DraculaN / Counter-Strike 2 / Esports,Inner Circle,B8,series,total,2.5,Over,over,-105,1.9524,0
+2026-12-20T08:05:11Z,bovada,35174217,2026-12-20T14:00:00Z,DraculaN / Counter-Strike 2 / Esports,Inner Circle,B8,series,total,2.5,Under,under,-125,1.8,0
+2026-12-20T08:05:11Z,bovada,35174217,2026-12-20T14:00:00Z,DraculaN / Counter-Strike 2 / Esports,Inner Circle,B8,map1,moneyline,,Inner Circle,home,-105,1.9524,0
+2026-12-20T08:05:11Z,bovada,35174217,2026-12-20T14:00:00Z,DraculaN / Counter-Strike 2 / Esports,Inner Circle,B8,map1,moneyline,,B8,away,-125,1.8,0
+2026-12-20T08:05:11Z,bovada,35174217,2026-12-20T14:00:00Z,DraculaN / Counter-Strike 2 / Esports,Inner Circle,B8,map2,moneyline,,Inner Circle,home,+130,2.3,0
+2026-12-20T08:05:11Z,bovada,35174217,2026-12-20T14:00:00Z,DraculaN / Counter-Strike 2 / Esports,Inner Circle,B8,map2,moneyline,,B8,away,-170,1.5882,0
+2026-12-20T08:05:11Z,bovada,35174217,2026-12-20T14:00:00Z,DraculaN / Counter-Strike 2 / Esports,Inner Circle,B8,map3,moneyline,,Inner Circle,home,+110,2.1,0
+2026-12-20T08:05:11Z,bovada,35174217,2026-12-20T14:00:00Z,DraculaN / Counter-Strike 2 / Esports,Inner Circle,B8,map3,moneyline,,B8,away,-145,1.69,0
+2026-12-20T08:05:11Z,bovada,35161596,2026-12-20T04:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,TYLOO,100Ra,series,moneyline,,TYLOO,home,-1000,1.1,0
+2026-12-20T08:05:11Z,bovada,35161596,2026-12-20T04:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,TYLOO,100Ra,series,moneyline,,100Ra,away,+550,6.5,0
+2026-12-20T08:05:11Z,bovada,35161596,2026-12-20T04:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,TYLOO,100Ra,series,total,2.5,Over,over,+140,2.4,0
+2026-12-20T08:05:11Z,bovada,35161596,2026-12-20T04:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,TYLOO,100Ra,series,total,2.5,Under,under,-185,1.5405,0
+2026-12-20T08:05:11Z,bovada,35161596,2026-12-20T04:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,TYLOO,100Ra,map1,moneyline,,TYLOO,home,-475,1.2105,0
+2026-12-20T08:05:11Z,bovada,35161596,2026-12-20T04:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,TYLOO,100Ra,map1,moneyline,,100Ra,away,+315,4.15,0
+2026-12-20T08:05:11Z,bovada,35161596,2026-12-20T04:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,TYLOO,100Ra,map2,moneyline,,TYLOO,home,-500,1.2,0
+2026-12-20T08:05:11Z,bovada,35161596,2026-12-20T04:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,TYLOO,100Ra,map2,moneyline,,100Ra,away,+325,4.25,0
+2026-12-20T08:05:11Z,bovada,35161596,2026-12-20T04:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,TYLOO,100Ra,map3,moneyline,,TYLOO,home,-475,1.2105,0
+2026-12-20T08:05:11Z,bovada,35161596,2026-12-20T04:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,TYLOO,100Ra,map3,moneyline,,100Ra,away,+315,4.15,0
+2026-12-20T08:05:11Z,bovada,35161596,2026-12-20T04:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,TYLOO,100Ra,map1,spread,-9.5,TYLOO,home,-115,1.87,1
+2026-12-20T08:05:11Z,bovada,35161596,2026-12-20T04:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,TYLOO,100Ra,map1,spread,9.5,100Ra,away,-115,1.87,1
+2026-12-20T08:05:11Z,bovada,35161200,2026-12-20T07:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,FlyQuest,Gosh,series,moneyline,,FlyQuest,home,-125,1.8,0
+2026-12-20T08:05:11Z,bovada,35161200,2026-12-20T07:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,FlyQuest,Gosh,series,moneyline,,Gosh,away,-105,1.9524,0
+2026-12-20T08:05:11Z,bovada,35161200,2026-12-20T07:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,FlyQuest,Gosh,series,total,2.5,Over,over,-110,1.9091,0
+2026-12-20T08:05:11Z,bovada,35161200,2026-12-20T07:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,FlyQuest,Gosh,series,total,2.5,Under,under,-120,1.8333,0
+2026-12-20T08:05:11Z,bovada,35161200,2026-12-20T07:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,FlyQuest,Gosh,map1,moneyline,,FlyQuest,home,-130,1.7692,0
+2026-12-20T08:05:11Z,bovada,35161200,2026-12-20T07:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,FlyQuest,Gosh,map1,moneyline,,Gosh,away,EVEN,2.0,0
+2026-12-20T08:05:11Z,bovada,35161200,2026-12-20T07:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,FlyQuest,Gosh,map2,moneyline,,FlyQuest,home,-110,1.9091,0
+2026-12-20T08:05:11Z,bovada,35161200,2026-12-20T07:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,FlyQuest,Gosh,map2,moneyline,,Gosh,away,-120,1.8333,0
+2026-12-20T08:05:11Z,bovada,35161200,2026-12-20T07:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,FlyQuest,Gosh,map3,moneyline,,FlyQuest,home,-120,1.8333,0
+2026-12-20T08:05:11Z,bovada,35161200,2026-12-20T07:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,FlyQuest,Gosh,map3,moneyline,,Gosh,away,-110,1.9091,0
+2026-12-20T08:05:11Z,bovada,35161200,2026-12-20T07:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,FlyQuest,Gosh,map1,spread,-2.5,FlyQuest,home,-110,1.9091,1
+2026-12-20T08:05:11Z,bovada,35161200,2026-12-20T07:00:00Z,eXTREMESLAND / Counter-Strike 2 / Esports,FlyQuest,Gosh,map1,spread,2.5,Gosh,away,-120,1.8333,1
+2026-12-20T08:05:11Z,kambi_paf,1030275940,2026-12-20T06:59:00Z,eXTREMESLAND,FlyQuest,BC.Game Esports,series,moneyline,,FlyQuest,FlyQuest,,2.15,0
+2026-12-20T08:05:11Z,kambi_paf,1030275940,2026-12-20T06:59:00Z,eXTREMESLAND,FlyQuest,BC.Game Esports,series,moneyline,,BC.Game Esports,BC.Game Esports,,1.67,0
