@@ -27775,3 +27775,13 @@ fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome
 2026-12-21T07:20:06Z,kambi_paf,1030285980,2026-12-21T11:30:00Z,European Pro League,GLITCH,Natus Vincere Junior,series,moneyline,,Natus Vincere Junior,Natus Vincere Junior,,1.98,0
 2026-12-21T07:20:06Z,kambi_paf,1030290758,2026-12-23T06:00:00Z,MySkill LG UltraGear,alienn academy,DNK,series,moneyline,,alienn academy,alienn academy,,1.63,0
 2026-12-21T07:20:06Z,kambi_paf,1030290758,2026-12-23T06:00:00Z,MySkill LG UltraGear,alienn academy,DNK,series,moneyline,,DNK,DNK,,2.14,0
+2026-12-21T17:01:41Z,bovada,35232411,2026-12-21T19:00:00Z,Series 16 / CCT Europe / Counter-Strike 2 / Esports,Dnk,Encelade,series,moneyline,,Dnk,home,EVEN,2.0,0
+2026-12-21T17:01:41Z,bovada,35232411,2026-12-21T19:00:00Z,Series 16 / CCT Europe / Counter-Strike 2 / Esports,Dnk,Encelade,series,moneyline,,Encelade,away,-130,1.7692,0
+2026-12-21T17:01:41Z,bovada,35232411,2026-12-21T19:00:00Z,Series 16 / CCT Europe / Counter-Strike 2 / Esports,Dnk,Encelade,map1,moneyline,,Dnk,home,-105,1.9524,0
+2026-12-21T17:01:41Z,bovada,35232411,2026-12-21T19:00:00Z,Series 16 / CCT Europe / Counter-Strike 2 / Esports,Dnk,Encelade,map1,moneyline,,Encelade,away,-125,1.8,0
+2026-12-21T17:01:41Z,bovada,35232411,2026-12-21T19:00:00Z,Series 16 / CCT Europe / Counter-Strike 2 / Esports,Dnk,Encelade,map2,moneyline,,Dnk,home,-105,1.9524,0
+2026-12-21T17:01:41Z,bovada,35232411,2026-12-21T19:00:00Z,Series 16 / CCT Europe / Counter-Strike 2 / Esports,Dnk,Encelade,map2,moneyline,,Encelade,away,-125,1.8,0
+2026-12-21T17:01:41Z,bovada,35232411,2026-12-21T19:00:00Z,Series 16 / CCT Europe / Counter-Strike 2 / Esports,Dnk,Encelade,map3,moneyline,,Dnk,home,-105,1.9524,0
+2026-12-21T17:01:41Z,bovada,35232411,2026-12-21T19:00:00Z,Series 16 / CCT Europe / Counter-Strike 2 / Esports,Dnk,Encelade,map3,moneyline,,Encelade,away,-125,1.8,0
+2026-12-21T17:01:41Z,kambi_paf,1030290724,2026-12-21T18:10:00Z,Streamers Battle,Team Buster,Team Shadowkek,series,moneyline,,Team Buster,Team Buster,,1.5,0
+2026-12-21T17:01:41Z,kambi_paf,1030290724,2026-12-21T18:10:00Z,Streamers Battle,Team Buster,Team Shadowkek,series,moneyline,,Team Shadowkek,Team Shadowkek,,2.55,0
