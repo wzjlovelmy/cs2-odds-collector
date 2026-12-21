@@ -1,29 +1,23 @@
 fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome,team,price_us,price_dec,is_alt
-2026-12-21T17:01:41Z,bovada,35232411,2026-12-21T19:00:00Z,Series 16 / CCT Europe / Counter-Strike 2 / Esports,Dnk,Encelade,series,moneyline,,Dnk,home,EVEN,2.0,0
-2026-12-21T17:01:41Z,bovada,35232411,2026-12-21T19:00:00Z,Series 16 / CCT Europe / Counter-Strike 2 / Esports,Dnk,Encelade,series,moneyline,,Encelade,away,-130,1.7692,0
-2026-12-21T17:01:41Z,bovada,35232411,2026-12-21T19:00:00Z,Series 16 / CCT Europe / Counter-Strike 2 / Esports,Dnk,Encelade,map1,moneyline,,Dnk,home,-105,1.9524,0
-2026-12-21T17:01:41Z,bovada,35232411,2026-12-21T19:00:00Z,Series 16 / CCT Europe / Counter-Strike 2 / Esports,Dnk,Encelade,map1,moneyline,,Encelade,away,-125,1.8,0
-2026-12-21T17:01:41Z,bovada,35232411,2026-12-21T19:00:00Z,Series 16 / CCT Europe / Counter-Strike 2 / Esports,Dnk,Encelade,map2,moneyline,,Dnk,home,-105,1.9524,0
-2026-12-21T17:01:41Z,bovada,35232411,2026-12-21T19:00:00Z,Series 16 / CCT Europe / Counter-Strike 2 / Esports,Dnk,Encelade,map2,moneyline,,Encelade,away,-125,1.8,0
-2026-12-21T17:01:41Z,bovada,35232411,2026-12-21T19:00:00Z,Series 16 / CCT Europe / Counter-Strike 2 / Esports,Dnk,Encelade,map3,moneyline,,Dnk,home,-105,1.9524,0
-2026-12-21T17:01:41Z,bovada,35232411,2026-12-21T19:00:00Z,Series 16 / CCT Europe / Counter-Strike 2 / Esports,Dnk,Encelade,map3,moneyline,,Encelade,away,-125,1.8,0
-2026-12-21T17:01:41Z,kambi_paf,1030290724,2026-12-21T18:10:00Z,Streamers Battle,Team Buster,Team Shadowkek,series,moneyline,,Team Buster,Team Buster,,1.5,0
-2026-12-21T17:01:41Z,kambi_paf,1030290724,2026-12-21T18:10:00Z,Streamers Battle,Team Buster,Team Shadowkek,series,moneyline,,Team Shadowkek,Team Shadowkek,,2.55,0
-2026-12-21T17:01:41Z,kambi_paf,1030290672,2026-12-22T09:00:00Z,United21,VOIT,Passion Academy,series,moneyline,,VOIT,VOIT,,1.67,0
-2026-12-21T17:01:41Z,kambi_paf,1030290672,2026-12-22T09:00:00Z,United21,VOIT,Passion Academy,series,moneyline,,Passion Academy,Passion Academy,,2.16,0
-2026-12-21T17:01:41Z,kambi_paf,1030290667,2026-12-22T11:30:00Z,United21,Invicta,Esport Academy Copenhagen,series,moneyline,,Invicta,Invicta,,2.8,0
-2026-12-21T17:01:41Z,kambi_paf,1030290667,2026-12-22T11:30:00Z,United21,Invicta,Esport Academy Copenhagen,series,moneyline,,Esport Academy Copenhagen,Esport Academy Copenhagen,,1.41,0
-2026-12-21T17:01:41Z,kambi_paf,1030290756,2026-12-23T06:00:00Z,MySkill LG UltraGear,WW Team,Young27,series,moneyline,,WW Team,WW Team,,1.19,0
-2026-12-21T17:01:41Z,kambi_paf,1030290756,2026-12-23T06:00:00Z,MySkill LG UltraGear,WW Team,Young27,series,moneyline,,Young27,Young27,,4.0,0
-2026-12-21T17:01:41Z,kambi_paf,1030290757,2026-12-23T06:00:00Z,MySkill LG UltraGear,DEPO,Chaos Enforcers,series,moneyline,,DEPO,DEPO,,1.44,0
-2026-12-21T17:01:41Z,kambi_paf,1030290757,2026-12-23T06:00:00Z,MySkill LG UltraGear,DEPO,Chaos Enforcers,series,moneyline,,Chaos Enforcers,Chaos Enforcers,,2.55,0
-2026-12-21T17:01:41Z,kambi_paf,1030290758,2026-12-23T06:00:00Z,MySkill LG UltraGear,alienn academy,DNK,series,moneyline,,alienn academy,alienn academy,,1.63,0
-2026-12-21T17:01:41Z,kambi_paf,1030290758,2026-12-23T06:00:00Z,MySkill LG UltraGear,alienn academy,DNK,series,moneyline,,DNK,DNK,,2.14,0
-2026-12-21T17:01:41Z,kambi_paf,1030290759,2026-12-23T06:00:00Z,MySkill LG UltraGear,LUNTIKI,Elimai,series,moneyline,,LUNTIKI,LUNTIKI,,1.23,0
-2026-12-21T17:01:41Z,kambi_paf,1030290759,2026-12-23T06:00:00Z,MySkill LG UltraGear,LUNTIKI,Elimai,series,moneyline,,Elimai,Elimai,,3.6,0
-2026-12-21T17:01:41Z,kambi_paf,1030290803,2026-12-25T09:00:00Z,VOID Autumn Cup,The Huns,Wept Xyloid Melancholy,series,moneyline,,The Huns,The Huns,,1.45,0
-2026-12-21T17:01:41Z,kambi_paf,1030290803,2026-12-25T09:00:00Z,VOID Autumn Cup,The Huns,Wept Xyloid Melancholy,series,moneyline,,Wept Xyloid Melancholy,Wept Xyloid Melancholy,,2.65,0
-2026-12-21T17:01:41Z,kambi_paf,1030290791,2026-12-25T12:00:00Z,CyberClash,WW Team,LUNTIKI,series,moneyline,,WW Team,WW Team,,2.55,0
-2026-12-21T17:01:41Z,kambi_paf,1030290791,2026-12-25T12:00:00Z,CyberClash,WW Team,LUNTIKI,series,moneyline,,LUNTIKI,LUNTIKI,,1.47,0
-2026-12-21T17:01:41Z,kambi_paf,1030290792,2026-12-25T15:00:00Z,CyberClash,Team Nemesis,Young27,series,moneyline,,Team Nemesis,Team Nemesis,,1.15,0
-2026-12-21T17:01:41Z,kambi_paf,1030290792,2026-12-25T15:00:00Z,CyberClash,Team Nemesis,Young27,series,moneyline,,Young27,Young27,,5.0,0
+2026-12-21T23:33:52Z,kambi_paf,1030290672,2026-12-22T09:00:00Z,United21,VOIT,Passion Academy,series,moneyline,,VOIT,VOIT,,1.5,0
+2026-12-21T23:33:52Z,kambi_paf,1030290672,2026-12-22T09:00:00Z,United21,VOIT,Passion Academy,series,moneyline,,Passion Academy,Passion Academy,,2.5,0
+2026-12-21T23:33:52Z,kambi_paf,1030299634,2026-12-22T09:00:00Z,European Pro League,NT,GLITCH,series,moneyline,,NT,NT,,2.23,0
+2026-12-21T23:33:52Z,kambi_paf,1030299634,2026-12-22T09:00:00Z,European Pro League,NT,GLITCH,series,moneyline,,GLITCH,GLITCH,,1.63,0
+2026-12-21T23:33:52Z,kambi_paf,1030290667,2026-12-22T11:30:00Z,United21,Invicta,Esport Academy Copenhagen,series,moneyline,,Invicta,Invicta,,2.8,0
+2026-12-21T23:33:52Z,kambi_paf,1030290667,2026-12-22T11:30:00Z,United21,Invicta,Esport Academy Copenhagen,series,moneyline,,Esport Academy Copenhagen,Esport Academy Copenhagen,,1.41,0
+2026-12-21T23:33:52Z,kambi_paf,1030290756,2026-12-23T06:00:00Z,MySkill LG UltraGear,WW Team,Young27,series,moneyline,,WW Team,WW Team,,1.19,0
+2026-12-21T23:33:52Z,kambi_paf,1030290756,2026-12-23T06:00:00Z,MySkill LG UltraGear,WW Team,Young27,series,moneyline,,Young27,Young27,,4.0,0
+2026-12-21T23:33:52Z,kambi_paf,1030290757,2026-12-23T06:00:00Z,MySkill LG UltraGear,DEPO,Chaos Enforcers,series,moneyline,,DEPO,DEPO,,1.44,0
+2026-12-21T23:33:52Z,kambi_paf,1030290757,2026-12-23T06:00:00Z,MySkill LG UltraGear,DEPO,Chaos Enforcers,series,moneyline,,Chaos Enforcers,Chaos Enforcers,,2.55,0
+2026-12-21T23:33:52Z,kambi_paf,1030290758,2026-12-23T06:00:00Z,MySkill LG UltraGear,alienn academy,DNK,series,moneyline,,alienn academy,alienn academy,,1.63,0
+2026-12-21T23:33:52Z,kambi_paf,1030290758,2026-12-23T06:00:00Z,MySkill LG UltraGear,alienn academy,DNK,series,moneyline,,DNK,DNK,,2.14,0
+2026-12-21T23:33:52Z,kambi_paf,1030290759,2026-12-23T06:00:00Z,MySkill LG UltraGear,LUNTIKI,Elimai,series,moneyline,,LUNTIKI,LUNTIKI,,1.16,0
+2026-12-21T23:33:52Z,kambi_paf,1030290759,2026-12-23T06:00:00Z,MySkill LG UltraGear,LUNTIKI,Elimai,series,moneyline,,Elimai,Elimai,,4.4,0
+2026-12-21T23:33:52Z,kambi_paf,1030298707,2026-12-23T09:00:00Z,European Pro League,Fire Flux Esports,Natus Vincere Junior,series,moneyline,,Fire Flux Esports,Fire Flux Esports,,1.96,0
+2026-12-21T23:33:52Z,kambi_paf,1030298707,2026-12-23T09:00:00Z,European Pro League,Fire Flux Esports,Natus Vincere Junior,series,moneyline,,Natus Vincere Junior,Natus Vincere Junior,,1.81,0
+2026-12-21T23:33:52Z,kambi_paf,1030290803,2026-12-25T09:00:00Z,VOID Autumn Cup,The Huns,Wept Xyloid Melancholy,series,moneyline,,The Huns,The Huns,,1.45,0
+2026-12-21T23:33:52Z,kambi_paf,1030290803,2026-12-25T09:00:00Z,VOID Autumn Cup,The Huns,Wept Xyloid Melancholy,series,moneyline,,Wept Xyloid Melancholy,Wept Xyloid Melancholy,,2.65,0
+2026-12-21T23:33:52Z,kambi_paf,1030290791,2026-12-25T12:00:00Z,CyberClash,WW Team,LUNTIKI,series,moneyline,,WW Team,WW Team,,2.55,0
+2026-12-21T23:33:52Z,kambi_paf,1030290791,2026-12-25T12:00:00Z,CyberClash,WW Team,LUNTIKI,series,moneyline,,LUNTIKI,LUNTIKI,,1.47,0
+2026-12-21T23:33:52Z,kambi_paf,1030290792,2026-12-25T15:00:00Z,CyberClash,Team Nemesis,Young27,series,moneyline,,Team Nemesis,Team Nemesis,,1.15,0
+2026-12-21T23:33:52Z,kambi_paf,1030290792,2026-12-25T15:00:00Z,CyberClash,Team Nemesis,Young27,series,moneyline,,Young27,Young27,,5.0,0

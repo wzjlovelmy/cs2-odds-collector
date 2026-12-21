@@ -27785,3 +27785,11 @@ fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome
 2026-12-21T17:01:41Z,bovada,35232411,2026-12-21T19:00:00Z,Series 16 / CCT Europe / Counter-Strike 2 / Esports,Dnk,Encelade,map3,moneyline,,Encelade,away,-125,1.8,0
 2026-12-21T17:01:41Z,kambi_paf,1030290724,2026-12-21T18:10:00Z,Streamers Battle,Team Buster,Team Shadowkek,series,moneyline,,Team Buster,Team Buster,,1.5,0
 2026-12-21T17:01:41Z,kambi_paf,1030290724,2026-12-21T18:10:00Z,Streamers Battle,Team Buster,Team Shadowkek,series,moneyline,,Team Shadowkek,Team Shadowkek,,2.55,0
+2026-12-21T23:33:52Z,kambi_paf,1030290672,2026-12-22T09:00:00Z,United21,VOIT,Passion Academy,series,moneyline,,VOIT,VOIT,,1.5,0
+2026-12-21T23:33:52Z,kambi_paf,1030290672,2026-12-22T09:00:00Z,United21,VOIT,Passion Academy,series,moneyline,,Passion Academy,Passion Academy,,2.5,0
+2026-12-21T23:33:52Z,kambi_paf,1030299634,2026-12-22T09:00:00Z,European Pro League,NT,GLITCH,series,moneyline,,NT,NT,,2.23,0
+2026-12-21T23:33:52Z,kambi_paf,1030299634,2026-12-22T09:00:00Z,European Pro League,NT,GLITCH,series,moneyline,,GLITCH,GLITCH,,1.63,0
+2026-12-21T23:33:52Z,kambi_paf,1030290759,2026-12-23T06:00:00Z,MySkill LG UltraGear,LUNTIKI,Elimai,series,moneyline,,LUNTIKI,LUNTIKI,,1.16,0
+2026-12-21T23:33:52Z,kambi_paf,1030290759,2026-12-23T06:00:00Z,MySkill LG UltraGear,LUNTIKI,Elimai,series,moneyline,,Elimai,Elimai,,4.4,0
+2026-12-21T23:33:52Z,kambi_paf,1030298707,2026-12-23T09:00:00Z,European Pro League,Fire Flux Esports,Natus Vincere Junior,series,moneyline,,Fire Flux Esports,Fire Flux Esports,,1.96,0
+2026-12-21T23:33:52Z,kambi_paf,1030298707,2026-12-23T09:00:00Z,European Pro League,Fire Flux Esports,Natus Vincere Junior,series,moneyline,,Natus Vincere Junior,Natus Vincere Junior,,1.81,0
