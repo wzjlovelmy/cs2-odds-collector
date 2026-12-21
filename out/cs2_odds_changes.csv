@@ -27747,3 +27747,31 @@ fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome
 2026-12-21T01:14:44Z,kambi_paf,1030290791,2026-12-25T12:00:00Z,CyberClash,WW Team,LUNTIKI,series,moneyline,,LUNTIKI,LUNTIKI,,1.47,0
 2026-12-21T01:14:44Z,kambi_paf,1030290792,2026-12-25T15:00:00Z,CyberClash,Team Nemesis,Young27,series,moneyline,,Team Nemesis,Team Nemesis,,1.15,0
 2026-12-21T01:14:44Z,kambi_paf,1030290792,2026-12-25T15:00:00Z,CyberClash,Team Nemesis,Young27,series,moneyline,,Young27,Young27,,5.0,0
+2026-12-21T07:20:06Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,series,moneyline,,Nice Try,home,+105,2.05,0
+2026-12-21T07:20:06Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,series,moneyline,,Fire Flux,away,-135,1.741,0
+2026-12-21T07:20:06Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,series,total,2.5,Over,over,+105,2.05,0
+2026-12-21T07:20:06Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,series,total,2.5,Under,under,-135,1.741,0
+2026-12-21T07:20:06Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map1,moneyline,,Nice Try,home,EVEN,2.0,0
+2026-12-21T07:20:06Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map1,moneyline,,Fire Flux,away,-130,1.7692,0
+2026-12-21T07:20:06Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map2,moneyline,,Nice Try,home,EVEN,2.0,0
+2026-12-21T07:20:06Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map2,moneyline,,Fire Flux,away,-130,1.7692,0
+2026-12-21T07:20:06Z,bovada,35203395,2026-12-21T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Glitch,Natus Vincere Junior,series,moneyline,,Glitch,home,-130,1.7692,0
+2026-12-21T07:20:06Z,bovada,35203395,2026-12-21T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Glitch,Natus Vincere Junior,series,moneyline,,Natus Vincere Junior,away,EVEN,2.0,0
+2026-12-21T07:20:06Z,bovada,35203395,2026-12-21T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Glitch,Natus Vincere Junior,series,spread,-1.5,Glitch,home,+200,3.0,0
+2026-12-21T07:20:06Z,bovada,35203395,2026-12-21T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Glitch,Natus Vincere Junior,series,spread,1.5,Natus Vincere Junior,away,-275,1.3636,0
+2026-12-21T07:20:06Z,bovada,35203395,2026-12-21T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Glitch,Natus Vincere Junior,series,total,2.5,Over,over,EVEN,2.0,0
+2026-12-21T07:20:06Z,bovada,35203395,2026-12-21T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Glitch,Natus Vincere Junior,series,total,2.5,Under,under,-130,1.7692,0
+2026-12-21T07:20:06Z,bovada,35203395,2026-12-21T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Glitch,Natus Vincere Junior,map1,moneyline,,Glitch,home,-120,1.8333,0
+2026-12-21T07:20:06Z,bovada,35203395,2026-12-21T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Glitch,Natus Vincere Junior,map1,moneyline,,Natus Vincere Junior,away,-110,1.9091,0
+2026-12-21T07:20:06Z,bovada,35203395,2026-12-21T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Glitch,Natus Vincere Junior,map2,moneyline,,Glitch,home,-120,1.8333,0
+2026-12-21T07:20:06Z,bovada,35203395,2026-12-21T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Glitch,Natus Vincere Junior,map2,moneyline,,Natus Vincere Junior,away,-110,1.9091,0
+2026-12-21T07:20:06Z,bovada,35203395,2026-12-21T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Glitch,Natus Vincere Junior,map3,moneyline,,Glitch,home,-130,1.7692,0
+2026-12-21T07:20:06Z,bovada,35203395,2026-12-21T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,Glitch,Natus Vincere Junior,map3,moneyline,,Natus Vincere Junior,away,EVEN,2.0,0
+2026-12-21T07:20:06Z,kambi_paf,1030274894,2026-12-21T09:00:00Z,European Pro League,NT,Fire Flux Esports,series,moneyline,,NT,NT,,2.06,0
+2026-12-21T07:20:06Z,kambi_paf,1030274894,2026-12-21T09:00:00Z,European Pro League,NT,Fire Flux Esports,series,moneyline,,Fire Flux Esports,Fire Flux Esports,,1.73,0
+2026-12-21T07:20:06Z,kambi_paf,1030290664,2026-12-21T09:10:00Z,United21,Bad Beavers,The Chosen Few,series,moneyline,,Bad Beavers,Bad Beavers,,1.65,0
+2026-12-21T07:20:06Z,kambi_paf,1030290664,2026-12-21T09:10:00Z,United21,Bad Beavers,The Chosen Few,series,moneyline,,The Chosen Few,The Chosen Few,,2.18,0
+2026-12-21T07:20:06Z,kambi_paf,1030285980,2026-12-21T11:30:00Z,European Pro League,GLITCH,Natus Vincere Junior,series,moneyline,,GLITCH,GLITCH,,1.79,0
+2026-12-21T07:20:06Z,kambi_paf,1030285980,2026-12-21T11:30:00Z,European Pro League,GLITCH,Natus Vincere Junior,series,moneyline,,Natus Vincere Junior,Natus Vincere Junior,,1.98,0
+2026-12-21T07:20:06Z,kambi_paf,1030290758,2026-12-23T06:00:00Z,MySkill LG UltraGear,alienn academy,DNK,series,moneyline,,alienn academy,alienn academy,,1.63,0
+2026-12-21T07:20:06Z,kambi_paf,1030290758,2026-12-23T06:00:00Z,MySkill LG UltraGear,alienn academy,DNK,series,moneyline,,DNK,DNK,,2.14,0
