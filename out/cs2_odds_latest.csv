@@ -1,25 +1,53 @@
 fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome,team,price_us,price_dec,is_alt
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,series,moneyline,,Nice Try,home,-115,1.87,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,series,moneyline,,Fire Flux,away,-115,1.87,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,series,spread,-1.5,Nice Try,home,+230,3.3,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,series,spread,1.5,Fire Flux,away,-325,1.3077,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,series,total,2.5,Over,over,-115,1.87,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,series,total,2.5,Under,under,-115,1.87,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map1,moneyline,,Nice Try,home,-115,1.87,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map1,moneyline,,Fire Flux,away,-115,1.87,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map1,spread,-2.5,Nice Try,home,+120,2.2,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map1,spread,2.5,Fire Flux,away,-155,1.6452,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map1,total,21.5,Over,over,-115,1.87,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map1,total,21.5,Under,under,-115,1.87,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map2,moneyline,,Nice Try,home,-115,1.87,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map2,moneyline,,Fire Flux,away,-115,1.87,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map2,spread,-2.5,Nice Try,home,+120,2.2,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map2,spread,2.5,Fire Flux,away,-155,1.6452,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map2,total,21.5,Over,over,-115,1.87,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map2,total,21.5,Under,under,-115,1.87,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map3,moneyline,,Nice Try,home,-115,1.87,0
-2026-12-20T22:04:19Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map3,moneyline,,Fire Flux,away,-115,1.87,0
-2026-12-20T22:04:19Z,kambi_paf,1030274894,2026-12-21T09:00:00Z,European Pro League,NT,Fire Flux Esports,series,moneyline,,NT,NT,,1.88,0
-2026-12-20T22:04:19Z,kambi_paf,1030274894,2026-12-21T09:00:00Z,European Pro League,NT,Fire Flux Esports,series,moneyline,,Fire Flux Esports,Fire Flux Esports,,1.88,0
-2026-12-20T22:04:19Z,kambi_paf,1030285980,2026-12-21T11:30:00Z,European Pro League,GLITCH,Natus Vincere Junior,series,moneyline,,GLITCH,GLITCH,,1.95,0
-2026-12-20T22:04:19Z,kambi_paf,1030285980,2026-12-21T11:30:00Z,European Pro League,GLITCH,Natus Vincere Junior,series,moneyline,,Natus Vincere Junior,Natus Vincere Junior,,1.82,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,series,moneyline,,Nice Try,home,-115,1.87,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,series,moneyline,,Fire Flux,away,-115,1.87,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,series,spread,-1.5,Nice Try,home,+230,3.3,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,series,spread,1.5,Fire Flux,away,-325,1.3077,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,series,total,2.5,Over,over,-115,1.87,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,series,total,2.5,Under,under,-115,1.87,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map1,moneyline,,Nice Try,home,-115,1.87,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map1,moneyline,,Fire Flux,away,-115,1.87,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map1,spread,-2.5,Nice Try,home,+120,2.2,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map1,spread,2.5,Fire Flux,away,-155,1.6452,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map1,total,21.5,Over,over,-115,1.87,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map1,total,21.5,Under,under,-115,1.87,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map2,moneyline,,Nice Try,home,-115,1.87,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map2,moneyline,,Fire Flux,away,-115,1.87,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map2,spread,-2.5,Nice Try,home,+120,2.2,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map2,spread,2.5,Fire Flux,away,-155,1.6452,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map2,total,21.5,Over,over,-115,1.87,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map2,total,21.5,Under,under,-115,1.87,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map3,moneyline,,Nice Try,home,-115,1.87,0
+2026-12-21T01:14:44Z,bovada,35164230,2026-12-21T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Nice Try,Fire Flux,map3,moneyline,,Fire Flux,away,-115,1.87,0
+2026-12-21T01:14:44Z,kambi_paf,1030290664,2026-12-21T09:00:00Z,United21,Bad Beavers,The Chosen Few,series,moneyline,,Bad Beavers,Bad Beavers,,1.67,0
+2026-12-21T01:14:44Z,kambi_paf,1030290664,2026-12-21T09:00:00Z,United21,Bad Beavers,The Chosen Few,series,moneyline,,The Chosen Few,The Chosen Few,,2.12,0
+2026-12-21T01:14:44Z,kambi_paf,1030274894,2026-12-21T09:00:00Z,European Pro League,NT,Fire Flux Esports,series,moneyline,,NT,NT,,1.98,0
+2026-12-21T01:14:44Z,kambi_paf,1030274894,2026-12-21T09:00:00Z,European Pro League,NT,Fire Flux Esports,series,moneyline,,Fire Flux Esports,Fire Flux Esports,,1.79,0
+2026-12-21T01:14:44Z,kambi_paf,1030290665,2026-12-21T11:30:00Z,United21,Fortress Esport,KOMANDA,series,moneyline,,Fortress Esport,Fortress Esport,,2.48,0
+2026-12-21T01:14:44Z,kambi_paf,1030290665,2026-12-21T11:30:00Z,United21,Fortress Esport,KOMANDA,series,moneyline,,KOMANDA,KOMANDA,,1.52,0
+2026-12-21T01:14:44Z,kambi_paf,1030285980,2026-12-21T11:30:00Z,European Pro League,GLITCH,Natus Vincere Junior,series,moneyline,,GLITCH,GLITCH,,1.83,0
+2026-12-21T01:14:44Z,kambi_paf,1030285980,2026-12-21T11:30:00Z,European Pro League,GLITCH,Natus Vincere Junior,series,moneyline,,Natus Vincere Junior,Natus Vincere Junior,,1.93,0
+2026-12-21T01:14:44Z,kambi_paf,1030290731,2026-12-21T12:00:00Z,Streamers Battle,Team OverDrive,Team Solo,series,moneyline,,Team Solo,Team Solo,,1.96,0
+2026-12-21T01:14:44Z,kambi_paf,1030290731,2026-12-21T12:00:00Z,Streamers Battle,Team OverDrive,Team Solo,series,moneyline,,Team OverDrive,Team OverDrive,,1.8,0
+2026-12-21T01:14:44Z,kambi_paf,1030290728,2026-12-21T15:00:00Z,Streamers Battle,Team OverDrive,Team Aunkere,series,moneyline,,Team OverDrive,Team OverDrive,,1.58,0
+2026-12-21T01:14:44Z,kambi_paf,1030290728,2026-12-21T15:00:00Z,Streamers Battle,Team OverDrive,Team Aunkere,series,moneyline,,Team Aunkere,Team Aunkere,,2.32,0
+2026-12-21T01:14:44Z,kambi_paf,1030290724,2026-12-21T18:00:00Z,Streamers Battle,Team Buster,Team Shadowkek,series,moneyline,,Team Buster,Team Buster,,1.67,0
+2026-12-21T01:14:44Z,kambi_paf,1030290724,2026-12-21T18:00:00Z,Streamers Battle,Team Buster,Team Shadowkek,series,moneyline,,Team Shadowkek,Team Shadowkek,,2.16,0
+2026-12-21T01:14:44Z,kambi_paf,1030290672,2026-12-22T09:00:00Z,United21,VOIT,Passion Academy,series,moneyline,,VOIT,VOIT,,1.67,0
+2026-12-21T01:14:44Z,kambi_paf,1030290672,2026-12-22T09:00:00Z,United21,VOIT,Passion Academy,series,moneyline,,Passion Academy,Passion Academy,,2.16,0
+2026-12-21T01:14:44Z,kambi_paf,1030290667,2026-12-22T11:30:00Z,United21,Invicta,Esport Academy Copenhagen,series,moneyline,,Invicta,Invicta,,2.8,0
+2026-12-21T01:14:44Z,kambi_paf,1030290667,2026-12-22T11:30:00Z,United21,Invicta,Esport Academy Copenhagen,series,moneyline,,Esport Academy Copenhagen,Esport Academy Copenhagen,,1.41,0
+2026-12-21T01:14:44Z,kambi_paf,1030290756,2026-12-23T06:00:00Z,MySkill LG UltraGear,WW Team,Young27,series,moneyline,,WW Team,WW Team,,1.19,0
+2026-12-21T01:14:44Z,kambi_paf,1030290756,2026-12-23T06:00:00Z,MySkill LG UltraGear,WW Team,Young27,series,moneyline,,Young27,Young27,,4.0,0
+2026-12-21T01:14:44Z,kambi_paf,1030290757,2026-12-23T06:00:00Z,MySkill LG UltraGear,DEPO,Chaos Enforcers,series,moneyline,,DEPO,DEPO,,1.44,0
+2026-12-21T01:14:44Z,kambi_paf,1030290757,2026-12-23T06:00:00Z,MySkill LG UltraGear,DEPO,Chaos Enforcers,series,moneyline,,Chaos Enforcers,Chaos Enforcers,,2.55,0
+2026-12-21T01:14:44Z,kambi_paf,1030290758,2026-12-23T06:00:00Z,MySkill LG UltraGear,alienn academy,DNK,series,moneyline,,alienn academy,alienn academy,,1.46,0
+2026-12-21T01:14:44Z,kambi_paf,1030290758,2026-12-23T06:00:00Z,MySkill LG UltraGear,alienn academy,DNK,series,moneyline,,DNK,DNK,,2.48,0
+2026-12-21T01:14:44Z,kambi_paf,1030290759,2026-12-23T06:00:00Z,MySkill LG UltraGear,LUNTIKI,Elimai,series,moneyline,,LUNTIKI,LUNTIKI,,1.23,0
+2026-12-21T01:14:44Z,kambi_paf,1030290759,2026-12-23T06:00:00Z,MySkill LG UltraGear,LUNTIKI,Elimai,series,moneyline,,Elimai,Elimai,,3.6,0
+2026-12-21T01:14:44Z,kambi_paf,1030290803,2026-12-25T09:00:00Z,VOID Autumn Cup,The Huns,Wept Xyloid Melancholy,series,moneyline,,The Huns,The Huns,,1.45,0
+2026-12-21T01:14:44Z,kambi_paf,1030290803,2026-12-25T09:00:00Z,VOID Autumn Cup,The Huns,Wept Xyloid Melancholy,series,moneyline,,Wept Xyloid Melancholy,Wept Xyloid Melancholy,,2.65,0
+2026-12-21T01:14:44Z,kambi_paf,1030290791,2026-12-25T12:00:00Z,CyberClash,WW Team,LUNTIKI,series,moneyline,,WW Team,WW Team,,2.55,0
+2026-12-21T01:14:44Z,kambi_paf,1030290791,2026-12-25T12:00:00Z,CyberClash,WW Team,LUNTIKI,series,moneyline,,LUNTIKI,LUNTIKI,,1.47,0
+2026-12-21T01:14:44Z,kambi_paf,1030290792,2026-12-25T15:00:00Z,CyberClash,Team Nemesis,Young27,series,moneyline,,Team Nemesis,Team Nemesis,,1.15,0
+2026-12-21T01:14:44Z,kambi_paf,1030290792,2026-12-25T15:00:00Z,CyberClash,Team Nemesis,Young27,series,moneyline,,Young27,Young27,,5.0,0
