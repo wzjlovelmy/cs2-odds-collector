@@ -27947,3 +27947,11 @@ fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome
 2026-12-23T17:36:30Z,bovada,35239801,2026-12-23T09:00:00Z,European Pro League / Counter-Strike 2 / Esports,Fire Flux,Natus Vincere Junior,map3,spread,2.5,Natus Vincere Junior,away,-170,1.5882,0
 2026-12-23T17:36:30Z,kambi_paf,1030290791,2026-12-25T12:00:00Z,CyberClash,WW Team,LUNTIKI,series,moneyline,,WW Team,WW Team,,3.1,0
 2026-12-23T17:36:30Z,kambi_paf,1030290791,2026-12-25T12:00:00Z,CyberClash,WW Team,LUNTIKI,series,moneyline,,LUNTIKI,LUNTIKI,,1.34,0
+2026-12-23T22:13:04Z,kambi_paf,1030322817,2026-12-24T09:00:00Z,MySkill LG UltraGear,Elimai,WW Team,series,moneyline,,Elimai,Elimai,,5.1,0
+2026-12-23T22:13:04Z,kambi_paf,1030322817,2026-12-24T09:00:00Z,MySkill LG UltraGear,Elimai,WW Team,series,moneyline,,WW Team,WW Team,,1.12,0
+2026-12-23T22:13:04Z,kambi_paf,1030322818,2026-12-24T12:00:00Z,MySkill LG UltraGear,LUNTIKI,Young27,series,moneyline,,LUNTIKI,LUNTIKI,,1.15,0
+2026-12-23T22:13:04Z,kambi_paf,1030322818,2026-12-24T12:00:00Z,MySkill LG UltraGear,LUNTIKI,Young27,series,moneyline,,Young27,Young27,,4.5,0
+2026-12-23T22:13:04Z,kambi_paf,1030290791,2026-12-25T12:00:00Z,CyberClash,WW Team,LUNTIKI,series,moneyline,,WW Team,WW Team,,2.95,0
+2026-12-23T22:13:04Z,kambi_paf,1030290791,2026-12-25T12:00:00Z,CyberClash,WW Team,LUNTIKI,series,moneyline,,LUNTIKI,LUNTIKI,,1.38,0
+2026-12-23T22:13:04Z,kambi_paf,1030290792,2026-12-25T15:00:00Z,CyberClash,Team Nemesis,Young27,series,moneyline,,Team Nemesis,Team Nemesis,,1.16,0
+2026-12-23T22:13:04Z,kambi_paf,1030290792,2026-12-25T15:00:00Z,CyberClash,Team Nemesis,Young27,series,moneyline,,Young27,Young27,,4.7,0
