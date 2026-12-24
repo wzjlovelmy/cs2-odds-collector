@@ -142,3 +142,4 @@
 {"ts": "2026-12-24T02:39:49Z", "rows": 28, "changed": 20, "metas": [{"source": "bovada", "status": 200, "events": 1, "rows": 16}, {"source": "kambi", "status": 200, "events": 6, "rows": 12}]}
 {"ts": "2026-12-24T09:22:53Z", "rows": 10, "changed": 6, "metas": [{"source": "bovada", "status": 200, "events": 0, "rows": 0}, {"source": "kambi", "status": 200, "events": 5, "rows": 10}]}
 {"ts": "2026-12-24T16:42:22Z", "rows": 6, "changed": 2, "metas": [{"source": "bovada", "status": 200, "events": 0, "rows": 0}, {"source": "kambi", "status": 200, "events": 3, "rows": 6}]}
+{"ts": "2026-12-24T21:35:08Z", "rows": 6, "changed": 0, "metas": [{"source": "bovada", "status": 200, "events": 0, "rows": 0}, {"source": "kambi", "status": 200, "events": 3, "rows": 6}]}
