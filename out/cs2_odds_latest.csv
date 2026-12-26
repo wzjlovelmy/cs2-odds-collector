@@ -1,5 +1,7 @@
 fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome,team,price_us,price_dec,is_alt
-2026-12-26T14:14:29Z,bovada,35387024,2026-12-26T05:30:00Z,VOID Masters / Counter-Strike 2 / Esports,5Star,Wxm,map2,moneyline,,5Star,home,+325,4.25,0
-2026-12-26T14:14:29Z,bovada,35387024,2026-12-26T05:30:00Z,VOID Masters / Counter-Strike 2 / Esports,5Star,Wxm,map2,moneyline,,Wxm,away,-500,1.2,0
-2026-12-26T14:14:29Z,kambi_paf,1030346973,2026-12-26T15:10:00Z,CyberClash,WW Team,Team Nemesis,series,moneyline,,WW Team,WW Team,,3.7,0
-2026-12-26T14:14:29Z,kambi_paf,1030346973,2026-12-26T15:10:00Z,CyberClash,WW Team,Team Nemesis,series,moneyline,,Team Nemesis,Team Nemesis,,1.25,0
+2026-12-26T18:53:56Z,kambi_paf,1030352826,2026-12-27T03:00:00Z,VOID Autumn Cup,Morningstar,Kaleido Gaming,series,moneyline,,Morningstar,Morningstar,,2.2,0
+2026-12-26T18:53:56Z,kambi_paf,1030352826,2026-12-27T03:00:00Z,VOID Autumn Cup,Morningstar,Kaleido Gaming,series,moneyline,,Kaleido Gaming,Kaleido Gaming,,1.64,0
+2026-12-26T18:53:56Z,kambi_paf,1030356893,2026-12-27T05:00:00Z,VOID Autumn Cup,Wept Xyloid Melancholy,Beast,series,moneyline,,Beast,Beast,,1.93,0
+2026-12-26T18:53:56Z,kambi_paf,1030356893,2026-12-27T05:00:00Z,VOID Autumn Cup,Wept Xyloid Melancholy,Beast,series,moneyline,,Wept Xyloid Melancholy,Wept Xyloid Melancholy,,1.83,0
+2026-12-26T18:53:56Z,kambi_paf,1030355567,2026-12-27T09:00:00Z,United21,Esport Academy Copenhagen,Invicta,series,moneyline,,Esport Academy Copenhagen,Esport Academy Copenhagen,,1.45,0
+2026-12-26T18:53:56Z,kambi_paf,1030355567,2026-12-27T09:00:00Z,United21,Esport Academy Copenhagen,Invicta,series,moneyline,,Invicta,Invicta,,2.65,0
