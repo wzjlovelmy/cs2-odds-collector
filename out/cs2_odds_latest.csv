@@ -1,9 +1,5 @@
 fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome,team,price_us,price_dec,is_alt
-2026-12-26T07:14:59Z,bovada,35368615,2026-12-25T08:00:00Z,VOID Masters / Counter-Strike 2 / Esports,Kaleido Gaming,Morningstar,map2,moneyline,,Kaleido Gaming,home,-210,1.4762,0
-2026-12-26T07:14:59Z,bovada,35368615,2026-12-25T08:00:00Z,VOID Masters / Counter-Strike 2 / Esports,Kaleido Gaming,Morningstar,map2,moneyline,,Morningstar,away,+160,2.6,0
-2026-12-26T07:14:59Z,bovada,35368615,2026-12-25T08:00:00Z,VOID Masters / Counter-Strike 2 / Esports,Kaleido Gaming,Morningstar,map3,moneyline,,Kaleido Gaming,home,-155,1.6452,0
-2026-12-26T07:14:59Z,bovada,35368615,2026-12-25T08:00:00Z,VOID Masters / Counter-Strike 2 / Esports,Kaleido Gaming,Morningstar,map3,moneyline,,Morningstar,away,+120,2.2,0
-2026-12-26T07:14:59Z,kambi_paf,1030346972,2026-12-26T12:00:00Z,CyberClash,LUNTIKI,Young27,series,moneyline,,Young27,Young27,,3.05,0
-2026-12-26T07:14:59Z,kambi_paf,1030346972,2026-12-26T12:00:00Z,CyberClash,LUNTIKI,Young27,series,moneyline,,LUNTIKI,LUNTIKI,,1.35,0
-2026-12-26T07:14:59Z,kambi_paf,1030346973,2026-12-26T15:00:00Z,CyberClash,WW Team,Team Nemesis,series,moneyline,,WW Team,WW Team,,3.7,0
-2026-12-26T07:14:59Z,kambi_paf,1030346973,2026-12-26T15:00:00Z,CyberClash,WW Team,Team Nemesis,series,moneyline,,Team Nemesis,Team Nemesis,,1.25,0
+2026-12-26T14:14:29Z,bovada,35387024,2026-12-26T05:30:00Z,VOID Masters / Counter-Strike 2 / Esports,5Star,Wxm,map2,moneyline,,5Star,home,+325,4.25,0
+2026-12-26T14:14:29Z,bovada,35387024,2026-12-26T05:30:00Z,VOID Masters / Counter-Strike 2 / Esports,5Star,Wxm,map2,moneyline,,Wxm,away,-500,1.2,0
+2026-12-26T14:14:29Z,kambi_paf,1030346973,2026-12-26T15:10:00Z,CyberClash,WW Team,Team Nemesis,series,moneyline,,WW Team,WW Team,,3.7,0
+2026-12-26T14:14:29Z,kambi_paf,1030346973,2026-12-26T15:10:00Z,CyberClash,WW Team,Team Nemesis,series,moneyline,,Team Nemesis,Team Nemesis,,1.25,0
