@@ -28019,3 +28019,21 @@ fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome
 2026-12-26T18:53:56Z,kambi_paf,1030355567,2026-12-27T09:00:00Z,United21,Esport Academy Copenhagen,Invicta,series,moneyline,,Invicta,Invicta,,2.65,0
 2026-12-26T22:36:15Z,kambi_paf,1030357459,2026-12-27T12:00:00Z,CyberClash,LUNTIKI,Team Nemesis,series,moneyline,,Team Nemesis,Team Nemesis,,1.47,0
 2026-12-26T22:36:15Z,kambi_paf,1030357459,2026-12-27T12:00:00Z,CyberClash,LUNTIKI,Team Nemesis,series,moneyline,,LUNTIKI,LUNTIKI,,2.55,0
+2026-12-27T15:18:32Z,bovada,35404812,2026-12-27T08:55:00Z,European Pro League / Counter-Strike 2 / Esports,Vasteras Esport,Passion Academy,series,moneyline,,Vasteras Esport,home,+145,2.45,0
+2026-12-27T15:18:32Z,bovada,35404812,2026-12-27T08:55:00Z,European Pro League / Counter-Strike 2 / Esports,Vasteras Esport,Passion Academy,series,moneyline,,Passion Academy,away,-190,1.5263,0
+2026-12-27T15:18:32Z,bovada,35404812,2026-12-27T08:55:00Z,European Pro League / Counter-Strike 2 / Esports,Vasteras Esport,Passion Academy,map1,moneyline,,Vasteras Esport,home,+120,2.2,0
+2026-12-27T15:18:32Z,bovada,35404812,2026-12-27T08:55:00Z,European Pro League / Counter-Strike 2 / Esports,Vasteras Esport,Passion Academy,map1,moneyline,,Passion Academy,away,-155,1.6452,0
+2026-12-27T15:18:32Z,bovada,35404812,2026-12-27T08:55:00Z,European Pro League / Counter-Strike 2 / Esports,Vasteras Esport,Passion Academy,map2,moneyline,,Vasteras Esport,home,+120,2.2,0
+2026-12-27T15:18:32Z,bovada,35404812,2026-12-27T08:55:00Z,European Pro League / Counter-Strike 2 / Esports,Vasteras Esport,Passion Academy,map2,moneyline,,Passion Academy,away,-155,1.6452,0
+2026-12-27T15:18:32Z,bovada,35404812,2026-12-27T08:55:00Z,European Pro League / Counter-Strike 2 / Esports,Vasteras Esport,Passion Academy,map3,moneyline,,Vasteras Esport,home,+120,2.2,0
+2026-12-27T15:18:32Z,bovada,35404812,2026-12-27T08:55:00Z,European Pro League / Counter-Strike 2 / Esports,Vasteras Esport,Passion Academy,map3,moneyline,,Passion Academy,away,-155,1.6452,0
+2026-12-27T15:18:32Z,bovada,35424600,2026-12-27T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,EA Copenhagen,Sssghoul,series,moneyline,,EA Copenhagen,home,-300,1.3333,0
+2026-12-27T15:18:32Z,bovada,35424600,2026-12-27T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,EA Copenhagen,Sssghoul,series,moneyline,,Sssghoul,away,+220,3.2,0
+2026-12-27T15:18:32Z,bovada,35424600,2026-12-27T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,EA Copenhagen,Sssghoul,map1,moneyline,,EA Copenhagen,home,-210,1.4762,0
+2026-12-27T15:18:32Z,bovada,35424600,2026-12-27T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,EA Copenhagen,Sssghoul,map1,moneyline,,Sssghoul,away,+160,2.6,0
+2026-12-27T15:18:32Z,bovada,35424600,2026-12-27T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,EA Copenhagen,Sssghoul,map2,moneyline,,EA Copenhagen,home,-210,1.4762,0
+2026-12-27T15:18:32Z,bovada,35424600,2026-12-27T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,EA Copenhagen,Sssghoul,map2,moneyline,,Sssghoul,away,+160,2.6,0
+2026-12-27T15:18:32Z,bovada,35424600,2026-12-27T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,EA Copenhagen,Sssghoul,map3,moneyline,,EA Copenhagen,home,-210,1.4762,0
+2026-12-27T15:18:32Z,bovada,35424600,2026-12-27T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,EA Copenhagen,Sssghoul,map3,moneyline,,Sssghoul,away,+160,2.6,0
+2026-12-27T15:18:32Z,kambi_paf,1030357459,2026-12-27T13:00:00Z,CyberClash,LUNTIKI,Team Nemesis,series,moneyline,,Team Nemesis,Team Nemesis,,2.2,0
+2026-12-27T15:18:32Z,kambi_paf,1030357459,2026-12-27T13:00:00Z,CyberClash,LUNTIKI,Team Nemesis,series,moneyline,,LUNTIKI,LUNTIKI,,1.64,0
