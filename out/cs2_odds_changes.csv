@@ -28037,3 +28037,5 @@ fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome
 2026-12-27T15:18:32Z,bovada,35424600,2026-12-27T11:30:00Z,European Pro League / Counter-Strike 2 / Esports,EA Copenhagen,Sssghoul,map3,moneyline,,Sssghoul,away,+160,2.6,0
 2026-12-27T15:18:32Z,kambi_paf,1030357459,2026-12-27T13:00:00Z,CyberClash,LUNTIKI,Team Nemesis,series,moneyline,,Team Nemesis,Team Nemesis,,2.2,0
 2026-12-27T15:18:32Z,kambi_paf,1030357459,2026-12-27T13:00:00Z,CyberClash,LUNTIKI,Team Nemesis,series,moneyline,,LUNTIKI,LUNTIKI,,1.64,0
+2026-12-27T19:55:18Z,kambi_paf,1030368365,2026-12-28T05:00:00Z,VOID Autumn Cup,Lynn Vision Gaming,Wept Xyloid Melancholy,series,moneyline,,Lynn Vision Gaming,Lynn Vision Gaming,,1.22,0
+2026-12-27T19:55:18Z,kambi_paf,1030368365,2026-12-28T05:00:00Z,VOID Autumn Cup,Lynn Vision Gaming,Wept Xyloid Melancholy,series,moneyline,,Wept Xyloid Melancholy,Wept Xyloid Melancholy,,3.95,0
