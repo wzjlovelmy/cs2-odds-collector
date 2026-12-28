@@ -1,7 +1,5 @@
 fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome,team,price_us,price_dec,is_alt
-2026-12-28T03:06:07Z,kambi_paf,1030368366,2026-12-28T03:00:00Z,VOID Autumn Cup,Morningstar,5star eSports,series,moneyline,,Morningstar,Morningstar,,1.82,0
-2026-12-28T03:06:07Z,kambi_paf,1030368366,2026-12-28T03:00:00Z,VOID Autumn Cup,Morningstar,5star eSports,series,moneyline,,5star eSports,5star eSports,,1.95,0
-2026-12-28T03:06:07Z,kambi_paf,1030368365,2026-12-28T05:00:00Z,VOID Autumn Cup,Lynn Vision Gaming,Wept Xyloid Melancholy,series,moneyline,,Lynn Vision Gaming,Lynn Vision Gaming,,1.22,0
-2026-12-28T03:06:07Z,kambi_paf,1030368365,2026-12-28T05:00:00Z,VOID Autumn Cup,Lynn Vision Gaming,Wept Xyloid Melancholy,series,moneyline,,Wept Xyloid Melancholy,Wept Xyloid Melancholy,,3.95,0
-2026-12-28T03:06:07Z,kambi_paf,1030363915,2026-12-28T09:00:00Z,United21,KOMANDA,Esport Academy Copenhagen,series,moneyline,,KOMANDA,KOMANDA,,1.68,0
-2026-12-28T03:06:07Z,kambi_paf,1030363915,2026-12-28T09:00:00Z,United21,KOMANDA,Esport Academy Copenhagen,series,moneyline,,Esport Academy Copenhagen,Esport Academy Copenhagen,,2.14,0
+2026-12-28T11:22:43Z,bovada,35459405,2026-12-28T03:00:00Z,VOID Masters / Counter-Strike 2 / Esports,5Star,Morningstar,map2,moneyline,,5Star,home,-145,1.69,0
+2026-12-28T11:22:43Z,bovada,35459405,2026-12-28T03:00:00Z,VOID Masters / Counter-Strike 2 / Esports,5Star,Morningstar,map2,moneyline,,Morningstar,away,+110,2.1,0
+2026-12-28T11:22:43Z,kambi_paf,1030363915,2026-12-28T09:18:00Z,United21,KOMANDA,Esport Academy Copenhagen,series,moneyline,,KOMANDA,KOMANDA,,1.04,0
+2026-12-28T11:22:43Z,kambi_paf,1030363915,2026-12-28T09:18:00Z,United21,KOMANDA,Esport Academy Copenhagen,series,moneyline,,Esport Academy Copenhagen,Esport Academy Copenhagen,,10.0,0
