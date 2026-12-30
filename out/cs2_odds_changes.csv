@@ -28169,3 +28169,20 @@ fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome
 2026-12-29T20:16:28Z,bovada,35498630,2027-01-02T19:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Virtus.pro,Luntiki,series,spread,-1.5,Luntiki,away,+425,5.25,1
 2026-12-29T20:16:28Z,kambi_paf,1030386524,2026-12-30T03:00:00Z,VOID Autumn Cup,Lynn Vision Gaming,Wept Xyloid Melancholy,series,moneyline,,Lynn Vision Gaming,Lynn Vision Gaming,,1.12,0
 2026-12-29T20:16:28Z,kambi_paf,1030386524,2026-12-30T03:00:00Z,VOID Autumn Cup,Lynn Vision Gaming,Wept Xyloid Melancholy,series,moneyline,,Wept Xyloid Melancholy,Wept Xyloid Melancholy,,5.5,0
+2026-12-30T01:26:53Z,bovada,35508998,2026-12-30T03:00:00Z,VOID Masters / Counter-Strike 2 / Esports,Lynn Vision,Wxm,series,total,2.5,Over,over,+155,2.55,0
+2026-12-30T01:26:53Z,bovada,35508998,2026-12-30T03:00:00Z,VOID Masters / Counter-Strike 2 / Esports,Lynn Vision,Wxm,series,total,2.5,Under,under,-205,1.4878,0
+2026-12-30T01:26:53Z,bovada,35508998,2026-12-30T03:00:00Z,VOID Masters / Counter-Strike 2 / Esports,Lynn Vision,Wxm,map1,moneyline,,Lynn Vision,home,-425,1.2353,0
+2026-12-30T01:26:53Z,bovada,35508998,2026-12-30T03:00:00Z,VOID Masters / Counter-Strike 2 / Esports,Lynn Vision,Wxm,map1,moneyline,,Wxm,away,+285,3.85,0
+2026-12-30T01:26:53Z,bovada,35508998,2026-12-30T03:00:00Z,VOID Masters / Counter-Strike 2 / Esports,Lynn Vision,Wxm,map2,moneyline,,Lynn Vision,home,-350,1.2857,0
+2026-12-30T01:26:53Z,bovada,35508998,2026-12-30T03:00:00Z,VOID Masters / Counter-Strike 2 / Esports,Lynn Vision,Wxm,map2,moneyline,,Wxm,away,+250,3.5,0
+2026-12-30T01:26:53Z,bovada,35508998,2026-12-30T03:00:00Z,VOID Masters / Counter-Strike 2 / Esports,Lynn Vision,Wxm,map3,moneyline,,Lynn Vision,home,-325,1.3077,0
+2026-12-30T01:26:53Z,bovada,35508998,2026-12-30T03:00:00Z,VOID Masters / Counter-Strike 2 / Esports,Lynn Vision,Wxm,map3,moneyline,,Wxm,away,+230,3.3,0
+2026-12-30T01:26:53Z,bovada,35498631,2027-01-02T10:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,BIG,1113,map1,total,20.5,Over,over,-110,1.9091,0
+2026-12-30T01:26:53Z,bovada,35498631,2027-01-02T10:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,BIG,1113,map2,total,20.5,Over,over,-109,1.9174,0
+2026-12-30T01:26:53Z,bovada,35498431,2027-01-02T13:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Inner Circle,Movistar KOI,series,spread,1.5,Inner Circle,home,-350,1.2857,0
+2026-12-30T01:26:53Z,bovada,35498431,2027-01-02T13:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Inner Circle,Movistar KOI,series,spread,-1.5,Movistar KOI,away,+250,3.5,0
+2026-12-30T01:26:53Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,map1,moneyline,,Fnatic,home,-450,1.2222,0
+2026-12-30T01:26:53Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,map1,moneyline,,Johnny Speeds,away,+300,4.0,0
+2026-12-30T01:26:53Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,map1,total,20.5,Over,over,-113,1.885,0
+2026-12-30T01:26:53Z,kambi_paf,1030386524,2026-12-30T03:00:00Z,VOID Autumn Cup,Lynn Vision Gaming,Wept Xyloid Melancholy,series,moneyline,,Lynn Vision Gaming,Lynn Vision Gaming,,1.27,0
+2026-12-30T01:26:53Z,kambi_paf,1030386524,2026-12-30T03:00:00Z,VOID Autumn Cup,Lynn Vision Gaming,Wept Xyloid Melancholy,series,moneyline,,Wept Xyloid Melancholy,Wept Xyloid Melancholy,,3.55,0
