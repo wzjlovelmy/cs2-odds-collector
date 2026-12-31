@@ -28335,3 +28335,45 @@ fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome
 2026-12-31T17:52:51Z,kambi_paf,1030399469,2027-01-03T14:00:00Z,United21,Toobisie,Passion Academy,series,moneyline,,Passion Academy,Passion Academy,,4.9,0
 2026-12-31T17:52:51Z,kambi_paf,1030403913,2027-01-03T16:30:00Z,United21,WIMOK,TheChampionGG,series,moneyline,,TheChampionGG,TheChampionGG,,2.16,0
 2026-12-31T17:52:51Z,kambi_paf,1030403913,2027-01-03T16:30:00Z,United21,WIMOK,TheChampionGG,series,moneyline,,WIMOK,WIMOK,,1.67,0
+2026-12-31T23:04:36Z,bovada,35594824,2027-01-02T05:00:00Z,Asian Champions League / Counter-Strike 2 / Esports,Chinggis Warriors,Avengers,series,moneyline,,Chinggis Warriors,home,-155,1.6452,0
+2026-12-31T23:04:36Z,bovada,35594824,2027-01-02T05:00:00Z,Asian Champions League / Counter-Strike 2 / Esports,Chinggis Warriors,Avengers,series,moneyline,,Avengers,away,+120,2.2,0
+2026-12-31T23:04:36Z,bovada,35594824,2027-01-02T05:00:00Z,Asian Champions League / Counter-Strike 2 / Esports,Chinggis Warriors,Avengers,series,total,2.5,Over,over,-115,1.87,0
+2026-12-31T23:04:36Z,bovada,35594824,2027-01-02T05:00:00Z,Asian Champions League / Counter-Strike 2 / Esports,Chinggis Warriors,Avengers,series,total,2.5,Under,under,-115,1.87,0
+2026-12-31T23:04:36Z,bovada,35594824,2027-01-02T05:00:00Z,Asian Champions League / Counter-Strike 2 / Esports,Chinggis Warriors,Avengers,map1,moneyline,,Chinggis Warriors,home,-150,1.6667,0
+2026-12-31T23:04:36Z,bovada,35594824,2027-01-02T05:00:00Z,Asian Champions League / Counter-Strike 2 / Esports,Chinggis Warriors,Avengers,map1,moneyline,,Avengers,away,+115,2.15,0
+2026-12-31T23:04:36Z,bovada,35594824,2027-01-02T05:00:00Z,Asian Champions League / Counter-Strike 2 / Esports,Chinggis Warriors,Avengers,map2,moneyline,,Chinggis Warriors,home,-150,1.6667,0
+2026-12-31T23:04:36Z,bovada,35594824,2027-01-02T05:00:00Z,Asian Champions League / Counter-Strike 2 / Esports,Chinggis Warriors,Avengers,map2,moneyline,,Avengers,away,+115,2.15,0
+2026-12-31T23:04:36Z,bovada,35594824,2027-01-02T05:00:00Z,Asian Champions League / Counter-Strike 2 / Esports,Chinggis Warriors,Avengers,map3,moneyline,,Chinggis Warriors,home,-150,1.6667,0
+2026-12-31T23:04:36Z,bovada,35594824,2027-01-02T05:00:00Z,Asian Champions League / Counter-Strike 2 / Esports,Chinggis Warriors,Avengers,map3,moneyline,,Avengers,away,+115,2.15,0
+2026-12-31T23:04:36Z,bovada,35498631,2027-01-02T10:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,BIG,1113,series,moneyline,,BIG,home,-1600,1.0625,0
+2026-12-31T23:04:36Z,bovada,35498631,2027-01-02T10:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,BIG,1113,series,moneyline,,1113,away,+750,8.5,0
+2026-12-31T23:04:36Z,bovada,35498631,2027-01-02T10:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,BIG,1113,map2,moneyline,,BIG,home,-700,1.1429,0
+2026-12-31T23:04:36Z,bovada,35498631,2027-01-02T10:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,BIG,1113,map2,moneyline,,1113,away,+425,5.25,0
+2026-12-31T23:04:36Z,bovada,35498431,2027-01-02T13:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Inner Circle,Movistar KOI,series,moneyline,,Inner Circle,home,-155,1.6452,0
+2026-12-31T23:04:36Z,bovada,35498431,2027-01-02T13:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Inner Circle,Movistar KOI,series,moneyline,,Movistar KOI,away,+120,2.2,0
+2026-12-31T23:04:36Z,bovada,35498431,2027-01-02T13:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Inner Circle,Movistar KOI,map1,moneyline,,Inner Circle,home,-145,1.69,0
+2026-12-31T23:04:36Z,bovada,35498431,2027-01-02T13:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Inner Circle,Movistar KOI,map1,moneyline,,Movistar KOI,away,+110,2.1,0
+2026-12-31T23:04:36Z,bovada,35498431,2027-01-02T13:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Inner Circle,Movistar KOI,map2,moneyline,,Inner Circle,home,-135,1.741,0
+2026-12-31T23:04:36Z,bovada,35498431,2027-01-02T13:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Inner Circle,Movistar KOI,map2,moneyline,,Movistar KOI,away,+105,2.05,0
+2026-12-31T23:04:36Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,series,spread,-1.5,Fnatic,home,-185,1.5405,0
+2026-12-31T23:04:36Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,series,spread,1.5,Johnny Speeds,away,+140,2.4,0
+2026-12-31T23:04:36Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,map1,spread,-4.5,Fnatic,home,-115,1.87,0
+2026-12-31T23:04:36Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,map1,spread,4.5,Johnny Speeds,away,-115,1.87,0
+2026-12-31T23:04:36Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,map1,total,20.5,Over,over,-120,1.8333,0
+2026-12-31T23:04:36Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,map1,total,20.5,Under,under,-110,1.9091,0
+2026-12-31T23:04:36Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,map2,spread,-4.5,Fnatic,home,-115,1.87,0
+2026-12-31T23:04:36Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,map2,spread,4.5,Johnny Speeds,away,-115,1.87,0
+2026-12-31T23:04:36Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,map2,total,20.5,Over,over,-120,1.8333,0
+2026-12-31T23:04:36Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,map2,total,20.5,Under,under,-110,1.9091,0
+2026-12-31T23:04:36Z,bovada,35498630,2027-01-02T19:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Virtus.pro,Luntiki,series,spread,-1.5,Virtus.pro,home,+130,2.3,0
+2026-12-31T23:04:36Z,bovada,35498630,2027-01-02T19:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Virtus.pro,Luntiki,series,spread,1.5,Luntiki,away,-170,1.5882,0
+2026-12-31T23:04:36Z,bovada,35498630,2027-01-02T19:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Virtus.pro,Luntiki,series,total,2.5,Over,over,+110,2.1,0
+2026-12-31T23:04:36Z,bovada,35498630,2027-01-02T19:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Virtus.pro,Luntiki,series,total,2.5,Under,under,-145,1.69,0
+2026-12-31T23:04:36Z,bovada,35498630,2027-01-02T19:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Virtus.pro,Luntiki,map1,spread,-2.5,Virtus.pro,home,-135,1.741,0
+2026-12-31T23:04:36Z,bovada,35498630,2027-01-02T19:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Virtus.pro,Luntiki,map1,spread,2.5,Luntiki,away,+105,2.05,0
+2026-12-31T23:04:36Z,bovada,35498630,2027-01-02T19:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Virtus.pro,Luntiki,map1,total,21.5,Over,over,-110,1.9091,0
+2026-12-31T23:04:36Z,bovada,35498630,2027-01-02T19:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Virtus.pro,Luntiki,map1,total,21.5,Under,under,-120,1.8333,0
+2026-12-31T23:04:36Z,bovada,35498630,2027-01-02T19:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Virtus.pro,Luntiki,map2,spread,-2.5,Virtus.pro,home,-135,1.741,0
+2026-12-31T23:04:36Z,bovada,35498630,2027-01-02T19:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Virtus.pro,Luntiki,map2,spread,2.5,Luntiki,away,+105,2.05,0
+2026-12-31T23:04:36Z,bovada,35498630,2027-01-02T19:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Virtus.pro,Luntiki,map2,total,21.5,Over,over,-110,1.9091,0
+2026-12-31T23:04:36Z,bovada,35498630,2027-01-02T19:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Virtus.pro,Luntiki,map2,total,21.5,Under,under,-120,1.8333,0
