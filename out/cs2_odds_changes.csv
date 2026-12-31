@@ -28321,3 +28321,17 @@ fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome
 2026-12-31T10:06:04Z,kambi_paf,1030396966,2027-01-03T09:00:00Z,United21,WRAITH PCIFIC,Bad Beavers,series,moneyline,,WRAITH PCIFIC,WRAITH PCIFIC,,1.25,0
 2026-12-31T10:06:04Z,kambi_paf,1030396965,2027-01-03T11:30:00Z,United21,Esport Academy Copenhagen,KOMANDA,series,moneyline,,KOMANDA,KOMANDA,,1.47,0
 2026-12-31T10:06:04Z,kambi_paf,1030396965,2027-01-03T11:30:00Z,United21,Esport Academy Copenhagen,KOMANDA,series,moneyline,,Esport Academy Copenhagen,Esport Academy Copenhagen,,2.6,0
+2026-12-31T17:52:51Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,series,moneyline,,Fnatic,home,-700,1.1429,0
+2026-12-31T17:52:51Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,series,moneyline,,Johnny Speeds,away,+425,5.25,0
+2026-12-31T17:52:51Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,series,total,2.5,Over,over,+165,2.65,0
+2026-12-31T17:52:51Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,series,total,2.5,Under,under,-220,1.4545,0
+2026-12-31T17:52:51Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,map1,moneyline,,Fnatic,home,-410,1.2439,0
+2026-12-31T17:52:51Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,map1,moneyline,,Johnny Speeds,away,+280,3.8,0
+2026-12-31T17:52:51Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,map2,moneyline,,Fnatic,home,-375,1.2667,0
+2026-12-31T17:52:51Z,bovada,35498432,2027-01-02T16:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Fnatic,Johnny Speeds,map2,moneyline,,Johnny Speeds,away,+260,3.6,0
+2026-12-31T17:52:51Z,bovada,35498630,2027-01-02T19:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Virtus.pro,Luntiki,map1,moneyline,,Virtus.pro,home,-200,1.5,0
+2026-12-31T17:52:51Z,bovada,35498630,2027-01-02T19:00:00Z,Europe / RES Showdown 5 / Counter-Strike 2 / Esports,Virtus.pro,Luntiki,map1,moneyline,,Luntiki,away,+150,2.5,0
+2026-12-31T17:52:51Z,kambi_paf,1030399469,2027-01-03T14:00:00Z,United21,Toobisie,Passion Academy,series,moneyline,,Toobisie,Toobisie,,1.15,0
+2026-12-31T17:52:51Z,kambi_paf,1030399469,2027-01-03T14:00:00Z,United21,Toobisie,Passion Academy,series,moneyline,,Passion Academy,Passion Academy,,4.9,0
+2026-12-31T17:52:51Z,kambi_paf,1030403913,2027-01-03T16:30:00Z,United21,WIMOK,TheChampionGG,series,moneyline,,TheChampionGG,TheChampionGG,,2.16,0
+2026-12-31T17:52:51Z,kambi_paf,1030403913,2027-01-03T16:30:00Z,United21,WIMOK,TheChampionGG,series,moneyline,,WIMOK,WIMOK,,1.67,0
