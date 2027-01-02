@@ -28569,3 +28569,7 @@ fetched_at,source,event_id,start_time,league,home,away,scope,market,line,outcome
 2027-01-01T19:48:52Z,kambi_paf,1030419535,2027-01-02T10:00:00Z,RES Showdown SA,BIG,1113,series,moneyline,,1113,1113,,7.0,0
 2027-01-01T19:48:52Z,kambi_paf,1030419527,2027-01-02T15:00:00Z,RES Showdown EU,DENDELE CS,FAKEDOI,series,moneyline,,DENDELE CS,DENDELE CS,,1.12,0
 2027-01-01T19:48:52Z,kambi_paf,1030419527,2027-01-02T15:00:00Z,RES Showdown EU,DENDELE CS,FAKEDOI,series,moneyline,,FAKEDOI,FAKEDOI,,5.5,0
+2027-01-02T01:02:01Z,kambi_paf,1030419535,2027-01-02T10:00:00Z,RES Showdown SA,BIG,1113,series,moneyline,,BIG,BIG,,1.04,0
+2027-01-02T01:02:01Z,kambi_paf,1030419535,2027-01-02T10:00:00Z,RES Showdown SA,BIG,1113,series,moneyline,,1113,1113,,9.5,0
+2027-01-02T01:02:01Z,kambi_paf,1030419533,2027-01-02T19:00:00Z,RES Showdown SA,Virtus.Pro,LUNTIKI,series,moneyline,,Virtus.Pro,Virtus.Pro,,1.4,0
+2027-01-02T01:02:01Z,kambi_paf,1030419533,2027-01-02T19:00:00Z,RES Showdown SA,Virtus.Pro,LUNTIKI,series,moneyline,,LUNTIKI,LUNTIKI,,2.8,0
